@@ -1,6 +1,6 @@
 import type { QuizSession } from './quiz-session';
 
-const STORAGE_KEY = 'pdf-quiz-app-session';
+const STORAGE_KEY = 'freonis-quizi-session';
 
 export function loadStoredSession(): QuizSession | null {
   try {

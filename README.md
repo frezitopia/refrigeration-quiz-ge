@@ -1,4 +1,4 @@
-# PDF Quiz App
+# ფრეონის ქვიზი
 
 A responsive React + Vite + TypeScript quiz app generated from the attached PDF at `/Users/anriakhaladze/Downloads/1692.pdf`.
 
