@@ -1,0 +1,55 @@
+:root {
+  font-family:
+    'Noto Sans Georgian',
+    'IBM Plex Sans',
+    'Segoe UI',
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #e7eefc;
+  background-color: #08111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top center, rgba(17, 215, 255, 0.1), transparent 22%),
+    linear-gradient(180deg, #09111f 0%, #07101c 100%);
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(15, 32, 58, 0.72) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 32, 58, 0.72) 1px, transparent 1px),
+    #08111f;
+  background-size: 4.8rem 4.8rem;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid rgba(17, 215, 255, 0.8);
+  outline-offset: 3px;
+}
+
+#root {
+  min-height: 100vh;
+  display: grid;
+  place-items: start center;
+  padding: 2rem 1rem;
+}

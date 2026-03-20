@@ -1,0 +1,5992 @@
+{
+  "sourceFile": "/Users/anriakhaladze/Downloads/1692.pdf",
+  "extractedAt": "2026-03-20T14:56:40.978Z",
+  "totalQuestions": 206,
+  "questions": [
+    {
+      "id": "q-1",
+      "prompt": "სად არის განთავსებული დედამიწისათვის სასიცოცხლო ოზონის შრე?",
+      "options": [
+        "ტროპოსფეროში (დედამიწიდან 15კმ-მდე)",
+        "სტრატოსფეროში (დედამიწიდან 15 - 60კმ-ზე)",
+        "მეზოსფეროში (დედამიწიდან 60კმ-ზე მაღლა)",
+        "ყველა შრეში"
+      ],
+      "correctAnswer": "სტრატოსფეროში (დედამიწიდან 15 - 60კმ-ზე)",
+      "sourceRef": {
+        "page": 1,
+        "questionNumber": 1
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-2",
+      "prompt": "რა ტიპის რადიაციას შთანთქავს და ირეკლავს ოზონის შრე და არ ატარებს დედამიწის ზედაპირამდე?",
+      "options": [
+        "ულტრაიისფერ (უი) B და C რადიაციას",
+        "რენტგენის გამოსხივებას",
+        "ინფრაწითელ რადიაციას",
+        "გამა-გამოსხივებას"
+      ],
+      "correctAnswer": "ულტრაიისფერ (უი) B და C რადიაციას",
+      "sourceRef": {
+        "page": 1,
+        "questionNumber": 2
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-3",
+      "prompt": "დედამიწის ატმოსფეროს რომელ შრეში ავლენს ოზონი სათბური გაზის თვისებას და განიხილება როგორც დამაბინძურებელი?",
+      "options": [
+        "ტროპოსფეროში (დედამიწიდან 15კმ-მდე)",
+        "სტრატოსფეროში (დედამიწიდან 15 - 60კმ-ზე)",
+        "მეზოსფეროში (დედამიწიდან 60კმ-ზე მაღლა)",
+        "იონოსფეროში (დედამიწიდან 85კმ-ზე მაღლა)"
+      ],
+      "correctAnswer": "ტროპოსფეროში (დედამიწიდან 15კმ-მდე)",
+      "sourceRef": {
+        "page": 1,
+        "questionNumber": 3
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-4",
+      "prompt": "რომელი კონტინენტის თავზე აქვს ადგილი ოზონის შრის ყველაზე ძლიერ პერიოდულ გაიშვიათებას?",
+      "options": [
+        "ევროპის",
+        "ჩრდილო ამერიკის",
+        "ავსტრალიის",
+        "ანტარქტიდის"
+      ],
+      "correctAnswer": "ანტარქტიდის",
+      "sourceRef": {
+        "page": 2,
+        "questionNumber": 4
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-5",
+      "prompt": "რა იწვევს ატმოსფეროში ოზონის შრის დაშლას?",
+      "options": [
+        "ნახშირორჟანგი",
+        "ამიაკი და ნახშირწყალბადები (პროპანი, იზობუტანი და სხვ.)",
+        "ხელოვნური ქიმიკატები, რომლებიც შეიცავენ ჰალოგენებს (მაგ. ქლორს)",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ხელოვნური ქიმიკატები, რომლებიც შეიცავენ ჰალოგენებს (მაგ. ქლორს)",
+      "sourceRef": {
+        "page": 2,
+        "questionNumber": 5
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-6",
+      "prompt": "რა მახასიათებლის გამო აზიანებენ ოზონის შრეს ხელოვნური მაცივარაგენტები",
+      "options": [
+        "არიან ქიმიურად ძალიან აქტიური ნივთიერებები",
+        "გააჩნიათ ხანგრძლივი სიცოცხლისუნარიანობა",
+        "არიან ჰაერზე მსუბუქი და სწრაფად ადიან სტრატოსფეროში",
+        "არცერთი პასუხი არ არის სწორი"
+      ],
+      "correctAnswer": "გააჩნიათ ხანგრძლივი სიცოცხლისუნარიანობა",
+      "sourceRef": {
+        "page": 2,
+        "questionNumber": 6
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-7",
+      "prompt": "ჩამოთვლილთაგან რომელი ჯგუფის მაცივარაგენტებს გააჩნია ყველაზე დიდი ოზონის დაშლის პოტენციალი?",
+      "options": [
+        "ქფნ-ებს",
+        "წქფნ-ებს",
+        "წფნ-ებს",
+        "ყველას გააჩნია თანაბარი ოზონის დაშლის პოტენციალი"
+      ],
+      "correctAnswer": "ქფნ-ებს",
+      "sourceRef": {
+        "page": 2,
+        "questionNumber": 7
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-8",
+      "prompt": "ჩამოთვლილთაგან რომელ მაცივარაგენტს გააჩნია ნულოვანი ოზონის დაშლის პოტენციალი?",
+      "options": [
+        "R12",
+        "R22",
+        "R502",
+        "R717 (ამიაკი)"
+      ],
+      "correctAnswer": "R717 (ამიაკი)",
+      "sourceRef": {
+        "page": 2,
+        "questionNumber": 8
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-9",
+      "prompt": "ჩამოთვლილთაგან რომელი კოეფიციენტი აღნიშნავს მაცივარაგენტის სრულ ზემოქმედებას კლიმატის ცვლილებაზე?",
+      "options": [
+        "HGWP",
+        "TEWI",
+        "ODP",
+        "GWP"
+      ],
+      "correctAnswer": "TEWI",
+      "sourceRef": {
+        "page": 3,
+        "questionNumber": 9
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-10",
+      "prompt": "სამაცივრო ტექნიკის, ჰაერის კონდიცირებისა და თბური ტუმბოების სექტორის გარდა სად გამიყენება ოზონდამშლელი ნივთიერებები?",
+      "options": [
+        "სოფლის მეურნეობაში",
+        "ცეცხლმაქრობებში",
+        "გამხსნელების სექტორში",
+        "ყველა ჩამოთვლილში"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილში",
+      "sourceRef": {
+        "page": 3,
+        "questionNumber": 10
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-11",
+      "prompt": "რომელი სექტორია საქართველოში ოდნ-ების ყველაზე დიდი მომხმარებელი?",
+      "options": [
+        "სოფლის მეურნეობა",
+        "სახანძრო უსაფრთხოება",
+        "სამაცივრო ტექნიკის, ჰაერის კონდიცირებისა და თბური ტუმბოების სექტორი",
+        "გამხსნელების სექტორი"
+      ],
+      "correctAnswer": "სამაცივრო ტექნიკის, ჰაერის კონდიცირებისა და თბური ტუმბოების სექტორი",
+      "sourceRef": {
+        "page": 3,
+        "questionNumber": 11
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-12",
+      "prompt": "რა კატეგორიაა მანრეალის ოქმის მე-5 მუხლის ქვეყნები, რომელსაც მიეკუთვნება საქართველო?",
+      "options": [
+        "განვითარებადი ქვეყნები, რომლებშიც კონტროლირებადი ნივთიერებების მოხმარება მონრეალის ოქმთან მიერთების დროს არ აღემატებოდა 0.3კგ-ს ერთ სულ მოსახლეზე",
+        "ყველა განვითარებადი ქვეყანა",
+        "ყველა განვითარებული ქვეყანა",
+        "ქვეყნები, რომლებსაც არ გააჩნიათ კონტროლირებადი ნივთიერებების საკუთარი წარმოება"
+      ],
+      "correctAnswer": "განვითარებადი ქვეყნები, რომლებშიც კონტროლირებადი ნივთიერებების მოხმარება მონრეალის ოქმთან მიერთების დროს არ აღემატებოდა 0.3კგ-ს ერთ სულ მოსახლეზე",
+      "sourceRef": {
+        "page": 3,
+        "questionNumber": 12
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-13",
+      "prompt": "რამდენი პროცენტით უნდა შემცირდეს R22-ის მოხმარება საქართველოში 2020 წლისათვის?",
+      "options": [
+        "10%-ით",
+        "35%-ით",
+        "50%-ით",
+        "75%-ით"
+      ],
+      "correctAnswer": "35%-ით",
+      "sourceRef": {
+        "page": 4,
+        "questionNumber": 13
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-14",
+      "prompt": "რომელ წელს უნდა შეწყდეს სრულად ახალი R22-ის მოხმარება საქართველოში?",
+      "options": [
+        "2025 წ.",
+        "2030 წ.",
+        "2040 წ.",
+        "2050 წ."
+      ],
+      "correctAnswer": "2040 წ.",
+      "sourceRef": {
+        "page": 4,
+        "questionNumber": 14
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-15",
+      "prompt": "მონრეალის ოქმი წარმოადგენს:",
+      "options": [
+        "კანადაში მოქცევის დასაშვები და აკრძალული წესების ჩამონათვალს",
+        "მაცივარაგენტებთან მუშაობის წესების ჩამონათვალს",
+        "ოზონდამშლელი ნივთიერებების წარმოებისა და გამოყენების რეგულირების საერთაშორისო შეთანხმებას",
+        "შეერთებული შტატების მიერ გაწეული ჰუმანიტარული საკვები პროდუქტის განაწილების რეგულირებას"
+      ],
+      "correctAnswer": "ოზონდამშლელი ნივთიერებების წარმოებისა და გამოყენების რეგულირების საერთაშორისო შეთანხმებას",
+      "sourceRef": {
+        "page": 4,
+        "questionNumber": 15
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-16",
+      "prompt": "რა დაავადებები შეიძლება გამოიწვიოს ადამიანებში უი-რადიაციის სიჭარბემ?",
+      "options": [
+        "თვალის კატარაქტი",
+        "კანის კიბო",
+        "იმუნური სისტემის დაქვეითება",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 4,
+        "questionNumber": 16
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-17",
+      "prompt": "დედამიწის პირობებში ოზონის შრის დაშლის ყველაზე ძლიერი პოტენციალის მქონე ქფნ- ების სიცოცხლის ხანგრძლივობაა:",
+      "options": [
+        "100-150 წელი",
+        "50-100 წელი",
+        "25-50 წელი",
+        "10-25 წელი"
+      ],
+      "correctAnswer": "50-100 წელი",
+      "sourceRef": {
+        "page": 4,
+        "questionNumber": 17
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-18",
+      "prompt": "რა ჯგუფის მაცივარაგენტების წარმოებისა და გამოყენების ეტაპობრივ შემცირებას განსაზღვრავს მონრეალის ოქმის კიგალის დანართი?",
+      "options": [
+        "წფნ-ების",
+        "ქფნ-ების",
+        "წქფნ-ების",
+        "ბუნებრივი მაცივარაგენტების"
+      ],
+      "correctAnswer": "წფნ-ების",
+      "sourceRef": {
+        "page": 5,
+        "questionNumber": 18
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-19",
+      "prompt": "მონრეალის ოქმის კიგალის დანართის მიხედვით რომელ წლებში უნდა შესრულდეს წფნ-ების მოხმარების გაყინვა საბაზო დონეზე საქართველოში?",
+      "options": [
+        "2017-2020 წ.წ.",
+        "2020-2022 წ.წ.",
+        "2022-2024 წ.წ.",
+        "2024-2028 წ.წ."
+      ],
+      "correctAnswer": "2024-2028 წ.წ.",
+      "sourceRef": {
+        "page": 5,
+        "questionNumber": 19
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-20",
+      "prompt": "როგორ დადგინდება წფნ-ების მოხმარების საბაზო დონე საქართველოსთვის?",
+      "options": [
+        "2018-2020 წ.წ. მოხმარების საშუალო არითმეტიკულით",
+        "2020-2022 წ.წ. მოხმარების საშუალო არითმეტიკულით",
+        "2021-2023 წ.წ. მოხმარების საშუალო არითმეტიკულით",
+        "2022-2024 წ.წ. მოხმარების საშუალო არითმეტიკულით"
+      ],
+      "correctAnswer": "2020-2022 წ.წ. მოხმარების საშუალო არითმეტიკულით",
+      "sourceRef": {
+        "page": 5,
+        "questionNumber": 20
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-21",
+      "prompt": "საქართველოს კანონმდებლობით რა ვადით მიეცემა შესაბამისი სერტიფიკატი ტექნიკოსს, რომელიც ემსახურება ჰაერის კონდიციონერებს, სამაცივრო მოწყობილობებს და თბურ ტუმბოებს?",
+      "options": [
+        "1 წლით",
+        "2 წლით",
+        "3 წლით",
+        "5 წლით"
+      ],
+      "correctAnswer": "5 წლით",
+      "sourceRef": {
+        "page": 5,
+        "questionNumber": 21
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-22",
+      "prompt": "საქართველოს კანონმდებლობით რა მინიმალური რაოდენობის მაცივარაგენტის შემცველ სატაციონარულ მოწყობილობის მფლობელს ეკისრება ვალდებულება აწარმოოს სარეგისტრაციო ჟურნალი მაცივარაგენტების მოხმარებაზე?",
+      "options": [
+        "3კგ",
+        "5კგ",
+        "10კგ",
+        "50კგ"
+      ],
+      "correctAnswer": "3კგ",
+      "sourceRef": {
+        "page": 6,
+        "questionNumber": 22
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-23",
+      "prompt": "საქართველოს ეროვნული კანონმდებლობის რეგულირების სფეროებია:",
+      "options": [
+        "ოზონის შრის დაცვა",
+        "სამაცივრო ტექნიკის, ჰაერის კონდიცირებისა და თბური ტუმბოების სექტორის რეგულირება",
+        "ოზონდამშლელი ნივთიერებების იმპორტ-ექსპორტის რეგულირება",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 6,
+        "questionNumber": 23
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-24",
+      "prompt": "რა სიხშირით უნდა ხდებოდეს მოწყობილობის გეგმურად ჟონვაზე შემოწმება, რომელიც შეიცავს 3 კგ-დან 30 კგ-მდე მაცივარაგენტს?",
+      "options": [
+        "სულ მცირე, 3 თვეში ერთხელ",
+        "სულ მცირე, 6 თვეში ერთხელ",
+        "ყოველკვარტალურად",
+        "სულ მცირე, 12 თვეში ერთხელ"
+      ],
+      "correctAnswer": "სულ მცირე, 12 თვეში ერთხელ",
+      "sourceRef": {
+        "page": 6,
+        "questionNumber": 24
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-25",
+      "prompt": "რამდენი ლარით ჯარიმდება „მაცივარაგენტების მართვის ელექტრონული სისტემის წარმოების წესის“ მოთხოვნების დარღვევა?",
+      "options": [
+        "100",
+        "200",
+        "500",
+        "400"
+      ],
+      "correctAnswer": "500",
+      "sourceRef": {
+        "page": 6,
+        "questionNumber": 25
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-26",
+      "prompt": "რამდენი ლარით ჯარიმდება თბური ტუმბოების, ჰაერის კონდიცირებისა და სამაცივრო მოწყობილობების მომსახურების გარემოსდაცვითი მოთხოვნების შესახებ ტექნიკური რეგლამენტის ზოგადი მოთხოვნების დარღვევა?",
+      "options": [
+        "500",
+        "300",
+        "1000",
+        "1500"
+      ],
+      "correctAnswer": "1000",
+      "sourceRef": {
+        "page": 7,
+        "questionNumber": 26
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-27",
+      "prompt": "რამდენი ლარით ჯარიმდება არასერტიფიცირეული იურიდიული პირი მომსახურების გაწევის შემთხვევაში?",
+      "options": [
+        "1000",
+        "500",
+        "1500",
+        "2000"
+      ],
+      "correctAnswer": "1000",
+      "sourceRef": {
+        "page": 7,
+        "questionNumber": 27
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-28",
+      "prompt": "რამდენი ლარით ჯარიმდება არასერტიფიცირეული იურიდიული პირი მომსახურების განმეორებით გაწევის შემთხვევაში?",
+      "options": [
+        "1500",
+        "700",
+        "1000",
+        "2000"
+      ],
+      "correctAnswer": "2000",
+      "sourceRef": {
+        "page": 7,
+        "questionNumber": 28
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-29",
+      "prompt": "რამდენი ლარით ჯარიმდება არასერტიფიცირეული ფიზიკური პირი ან ინდივიდუალური მეწარმე მომსახურების გაწევის შემთხვევაში?",
+      "options": [
+        "300",
+        "100",
+        "600",
+        "400"
+      ],
+      "correctAnswer": "400",
+      "sourceRef": {
+        "page": 7,
+        "questionNumber": 29
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-30",
+      "prompt": "რამდენი ლარით ჯარიმდება არასერტიფიცირეული ფიზიკური პირი ან ინდივიდუალური მეწარმე მომსახურების განმეორებით გაწევის შემთხვევაში?",
+      "options": [
+        "500",
+        "150",
+        "200",
+        "800"
+      ],
+      "correctAnswer": "800",
+      "sourceRef": {
+        "page": 8,
+        "questionNumber": 30
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-31",
+      "prompt": "მონრეალის ოქმით გათვალისწინებული ნივთიერების დადგენილი წესის დარღვევით შეძენა/გასხვისება გამოიწვევს დაჯარიმებას აღნიშნული ნივთიერების თითოეულ კილოგრამზე",
+      "options": [
+        "150 ლარის ოდენობით",
+        "500 ლარის ოდენობით",
+        "200 ლარის ოდენობით",
+        "400 ლარის ოდენობით სსტ 70: 2013 საქართველოს სტანდარტიდან \"სამაცივრო სისტემების და თბური ტუმბოების მომსახურების უსაფრთხოებისა და გარემოს დაცვის მოთხოვნები\""
+      ],
+      "correctAnswer": "150 ლარის ოდენობით",
+      "sourceRef": {
+        "page": 8,
+        "questionNumber": 31
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-32",
+      "prompt": "რას ეწოდება მეორადი გაცივების ან გათბობის სისტემა?",
+      "options": [
+        "სისტემას, რომელშიც გასაცივებელ ან გასათბობ გარემოსა და სამაცივრო სისტემას შორის თბოცვლისათვის გამოიყენება დენადი თბომატარებელი",
+        "სისტემას, რომელშიც გაცივება ან გათბობა სრულდება ორ ან მეტ საფეხურად",
+        "კასკადურ სამაცივრო სისტემას",
+        "არცერთს ჩამოთვლილთაგან"
+      ],
+      "correctAnswer": "სისტემას, რომელშიც გასაცივებელ ან გასათბობ გარემოსა და სამაცივრო სისტემას შორის თბოცვლისათვის გამოიყენება დენადი თბომატარებელი",
+      "sourceRef": {
+        "page": 8,
+        "questionNumber": 32
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-33",
+      "prompt": "სსტ 70: 2013 საქართველოს სტანდარტის \"სამაცივრო სისტემების და თბური ტუმბოების მომსახურების უსაფრთხოებისა და გარემოს დაცვის მოთხოვნები\" მიხედვით რას ეწოდება დაკავებული სათავსო?",
+      "options": [
+        "სათავსოს, სადაც განთავსებულია სამაცივრო სისტემის ძირითადი კომპონენტები",
+        "სათავსოს, სადაც განთავსებულია ავტომატური მართვის ბლოკი",
+        "სათავსოს, რომელშიც მნიშვნელოვანი დროის განმავლობაში იმყოფებიან ადამიანები",
+        "ყველა ჩამოთვლილს"
+      ],
+      "correctAnswer": "სათავსოს, რომელშიც მნიშვნელოვანი დროის განმავლობაში იმყოფებიან ადამიანები",
+      "sourceRef": {
+        "page": 9,
+        "questionNumber": 33
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-34",
+      "prompt": "რა მოწყობილობაა ჰერმეტული კომპრესორი?",
+      "options": [
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმი იხსნება საჭიროების შემთხვევაში",
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმიც არ იხსნება",
+        "კომპრესორი, რომლის ჰერმეტულ გარსაცმიდან გამოდის ლილვის ნაწილი ელექტროძრავთან მისაერთებლად",
+        "ყველა კომპრესორი, რომლიდანაც მაცივარაგენტის გაჟონვას არა აქვს ადგილი"
+      ],
+      "correctAnswer": "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმიც არ იხსნება",
+      "sourceRef": {
+        "page": 9,
+        "questionNumber": 34
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-35",
+      "prompt": "რა მოწყობილობაა ნახევრად-ჰერმეტული კომპრესორი?",
+      "options": [
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმი იხსნება საჭიროების შემთხვევაში",
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმიც არ იხსნება",
+        "კომპრესორი, რომლის ჰერმეტულ გარსაცმიდან გამოდის ლილვის ნაწილი ელექტროძრავთან მისაერთებლად",
+        "ყველა კომპრესორი, რომლიდანაც შეიძლება ადგილი ჰქონდეს მაცივარაგენტის გაჟონვას"
+      ],
+      "correctAnswer": "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმი იხსნება საჭიროების შემთხვევაში",
+      "sourceRef": {
+        "page": 9,
+        "questionNumber": 35
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-36",
+      "prompt": "რა მოწყობილობაა ღია კომპრესორი?",
+      "options": [
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმი იხსნება საჭიროების შემთხვევაში",
+        "ერთიან გარსაცმში ჩამონტაჟებული კომპრესორი და ელექტროძრავა, რომლის გარსაცმიც არ იხსნება",
+        "კომპრესორი, რომლის ჰერმეტულ გარსაცმიდან გამოდის ლილვის ნაწილი ელექტროძრავთან მისაერთებლად",
+        "ყველა კომპრესორი, როდესაც მისი ჰერმეტულობა დარღვეულია და ადგილი აქვს მაცივარაგენტის გაჟონვას"
+      ],
+      "correctAnswer": "კომპრესორი, რომლის ჰერმეტულ გარსაცმიდან გამოდის ლილვის ნაწილი ელექტროძრავთან მისაერთებლად",
+      "sourceRef": {
+        "page": 10,
+        "questionNumber": 36
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-37",
+      "prompt": "რა მოწყობილობაა კონდენსატორული აგრეგატი?",
+      "options": [
+        "კონდენსატორისა და მისი ჰაერით ან წყლით გამაგრილებელი მწყობილობის ერთობლიობა",
+        "კონდენსატორისა და სითხის რესივერის კომბინირება",
+        "კასკადური სისტემის კონდენსატორი, რომელიც ამავდროულად ასრულებს საორთქლებლის როლს",
+        "მარეგულირებელი ხელსაწყოებით აღჭურვილი ერთი ან მეტი კომპრესორის, კონდენსატორის, სითხის რესივერის (როდესაც აუცილებელია) ერთობლიობა"
+      ],
+      "correctAnswer": "მარეგულირებელი ხელსაწყოებით აღჭურვილი ერთი ან მეტი კომპრესორის, კონდენსატორის, სითხის რესივერის (როდესაც აუცილებელია) ერთობლიობა",
+      "sourceRef": {
+        "page": 10,
+        "questionNumber": 37
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-38",
+      "prompt": "რა სახის ტესტირება უნდა ჩაუტარდეს სამაცივრო სისტემას მის მომსახურებაზე აყვანამდე?",
+      "options": [
+        "სიმტკიცეზე წნევის ტესტი",
+        "გაჟონვაზე ტესტი",
+        "დამცავი მოწყობილობის ფუნქციონირების ტესტი",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 10,
+        "questionNumber": 38
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-39",
+      "prompt": "სსტ 70: 2013 საქართველოს სტანდარტის \"სამაცივრო სისტემების და თბური ტუმბოების მომსახურების უსაფრთხოებისა და გარემოს დაცვის მოთხოვნები\" მიხედვით რა მინიმალური ხანგრძლივობის სტაჟირება უნდა ჰქონდეს გავლილი ტექნიკოსს სამაცივრო სისტემის დამოუკიდებლად მომსახურებაზე დასაშვებად?",
+      "options": [
+        "1 თვე",
+        "3 თვე",
+        "6 თვე",
+        "12 თვე"
+      ],
+      "correctAnswer": "1 თვე",
+      "sourceRef": {
+        "page": 11,
+        "questionNumber": 39
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-40",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნება მაცივარაგენტი R22?",
+      "options": [
+        "A3",
+        "A1",
+        "A2",
+        "B2L"
+      ],
+      "correctAnswer": "A1",
+      "sourceRef": {
+        "page": 11,
+        "questionNumber": 40
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-41",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნებიან მაცივარაგენტები R600a (იზობუტანი) და R290 (პროპანი)?",
+      "options": [
+        "A3",
+        "A1",
+        "A2L",
+        "B2"
+      ],
+      "correctAnswer": "A3",
+      "sourceRef": {
+        "page": 11,
+        "questionNumber": 41
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-42",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნება მაცივარაგენტი R744 (ნახშირორჟანგი)?",
+      "options": [
+        "A3",
+        "A1",
+        "A2",
+        "B2L"
+      ],
+      "correctAnswer": "A1",
+      "sourceRef": {
+        "page": 11,
+        "questionNumber": 42
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-43",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნება მაცივარაგენტი R717 (ამიაკი)?",
+      "options": [
+        "A1",
+        "A3",
+        "A2L",
+        "B2"
+      ],
+      "correctAnswer": "B2",
+      "sourceRef": {
+        "page": 11,
+        "questionNumber": 43
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-44",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნება მაცივარაგენტი R1234yf?",
+      "options": [
+        "A1",
+        "A2",
+        "A3",
+        "B2L"
+      ],
+      "correctAnswer": "B2L",
+      "sourceRef": {
+        "page": 12,
+        "questionNumber": 44
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-45",
+      "prompt": "უსაფრთხოების რომელ ჯგუფს მიეკუთვნება მაცივარაგენტი R410A?",
+      "options": [
+        "A1",
+        "A2L",
+        "A3",
+        "B2"
+      ],
+      "correctAnswer": "A1",
+      "sourceRef": {
+        "page": 12,
+        "questionNumber": 45
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-46",
+      "prompt": "როგორია R134a მაცივარაგენტის მაქსიმალური ჩატვირთვის ნორმა დაკავებული სათავსოს ერთეულ მოცულობაში (პრაქტიკული ნორმა)?",
+      "options": [
+        "0.008კგ/მ3",
+        "0.00035კგ/მ3",
+        "0.25კგ/მ3",
+        "0.07კგ/მ3"
+      ],
+      "correctAnswer": "0.25კგ/მ3",
+      "sourceRef": {
+        "page": 12,
+        "questionNumber": 46
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-47",
+      "prompt": "როგორია R717-ის (ამიაკის) მაქსიმალური ჩატვირთვის ნორმა დაკავებული სათავსოსერთეულ მოცულობაში (პრაქტიკული ნორმა)?",
+      "options": [
+        "0.008კგ/მ3",
+        "0.00035კგ/მ3",
+        "0.25კგ/მ3",
+        "0.07კგ/მ3"
+      ],
+      "correctAnswer": "0.00035კგ/მ3",
+      "sourceRef": {
+        "page": 12,
+        "questionNumber": 47
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-48",
+      "prompt": "როგორია R290-ის (პროპანის) მაქსიმალური ჩატვირთვის ნორმა დაკავებული სათავსოსერთეულ მოცულობაში (პრაქტიკული ნორმა)?",
+      "options": [
+        "0.008კგ/მ3",
+        "0.00035კგ/მ3",
+        "0.25კგ/მ3",
+        "0.07კგ/მ3"
+      ],
+      "correctAnswer": "0.008კგ/მ3",
+      "sourceRef": {
+        "page": 13,
+        "questionNumber": 48
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-49",
+      "prompt": "როგორია R744-ის (ნახშირორჟანგის) მაქსიმალური ჩატვირთვის ნორმა დაკავებულისათავსოს ერთეულ მოცულობაში (პრაქტიკული ნორმა)?",
+      "options": [
+        "0.008კგ/მ3",
+        "0.00035კგ/მ3",
+        "0.25კგ/მ3",
+        "0.07კგ/მ3"
+      ],
+      "correctAnswer": "0.07კგ/მ3",
+      "sourceRef": {
+        "page": 13,
+        "questionNumber": 49
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-50",
+      "prompt": "რაზეა დამოკიდებული მაცივარაგენტის მაქსიმალური რაოდენობა სამაცივრო სისტემაში, როდესაც მაცივარაგენტის შემცველი ნაწილები განთავსებულია დაკავებულ სათავსოში?",
+      "options": [
+        "პრაქტიკულ ნორმაზე",
+        "აალებადობის ქვედა ზღვარზე (LFL)",
+        "სათავსოს მოცულობაზე",
+        "ყველა ჩამოთვლილზე"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილზე",
+      "sourceRef": {
+        "page": 13,
+        "questionNumber": 50
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-51",
+      "prompt": "რას უდრის მაღალი ტოქსიკურობის (კლასი B) მქონე მაცივარაგენტის ზღვრული კონცენტრაცია, რომლის მიღწევა და გადაჭარბება ავნებს ყველა მუშაკს, ვინც შეიძლება იმყოფებოდეს მისი ზემოქმედების ქვეშ ყოველდღე 8 სამუშაო საათის და 40-საათიანი სამუშაო კვირის განმავლობაში? 3",
+      "options": [
+        "300 მლ/მ 3",
+        "400 მლ/მ 3",
+        "500 მლ/მ 3",
+        "600 მლ/მ"
+      ],
+      "correctAnswer": "400 მლ/მ 3",
+      "sourceRef": {
+        "page": 13,
+        "questionNumber": 51
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-52",
+      "prompt": "აალებადობის რომელი კლასი შეესაბამება მაღალი აალებადობის მაცივარაგენტს?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctAnswer": "3",
+      "sourceRef": {
+        "page": 14,
+        "questionNumber": 52
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-53",
+      "prompt": "როგორი უნდა იყოს ჰაერის ცვლა სამანქანო და სააპარატო ოთახებში, როდესაც ისინი დაკავებული სათავსოებია?",
+      "options": [
+        "4-ჯერადი ცვლა საათში",
+        "3-ჯერადი ცვლა საათში",
+        "2-ჯერადი ცვლა საათში",
+        "1-ჯერადი ცვლა საათში"
+      ],
+      "correctAnswer": "4-ჯერადი ცვლა საათში",
+      "sourceRef": {
+        "page": 14,
+        "questionNumber": 53
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-54",
+      "prompt": "რას უდრის მინიმალური სხვაობა ცხელი ზედაპირის ტემპერატურასა და მასთან შეხებაში მყოფი მაცივარაგენტის თვითაალების ტემპერატურას შორის? 0",
+      "options": [
+        "120C 0",
+        "130C 0",
+        "140C 0",
+        "150C"
+      ],
+      "correctAnswer": "150C",
+      "sourceRef": {
+        "page": 14,
+        "questionNumber": 54
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-55",
+      "prompt": "A2 და A3 კლასის მაცივარაგენტის დეტექტორმა უნდა დაიწყოს ფუნქციონირებამაშინ, როდესაც ჰაერში მაცივარაგენტის კონცენტრაციის დონე მიაღწევს მისიაალებადობის ქვედა ზღვრის:",
+      "options": [
+        "10%-ს",
+        "20%-ს",
+        "30%-ს",
+        "40%-ს"
+      ],
+      "correctAnswer": "20%-ს",
+      "sourceRef": {
+        "page": 14,
+        "questionNumber": 55
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-56",
+      "prompt": "მოწყობილობის განთავსების ადგილის ვიზუალურ ინსპექტირებისას უნდა შემოწმდეს:",
+      "options": [
+        "სამანქანო და სააპარატო ოთახების მექანიკური ვენტილაციის ვარგისიანობა",
+        "მაცივარაგენტის დეტექტორის, განგაშებისა და საავარიო განათების ვარგისიანობა",
+        "პერსონალის დამცავი აღჭურვილობის ხელმისაწვდომობა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 15,
+        "questionNumber": 56
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-57",
+      "prompt": "გარეგანი ვიზუალური ინსპექტირების ფურცელში მოცემული უნდა იყოს შემდეგი ინფორმაცია:",
+      "options": [
+        "მთლიანი მოწყობილობის შედარება სამაცივრო და ელექტრო სისტემების ნახაზებთან",
+        "წნევის ქვეშ მყოფ ჭურჭლებზე დოკუმენტაციის არსებობა",
+        "მიერთებების, სამაგრების, ფიქსატორების და შედუღების ადგილების ვარგისიანობა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 15,
+        "questionNumber": 57
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-58",
+      "prompt": "ამიაკის რა რაოდენობის შემცველ სამაცივრო სისტემებს უნდა ჰქონდეს ჩამკეტი არმატურა სისტემიდან რესივერების იზოლირებისათვის?",
+      "options": [
+        "50კგ-ზე მეტი",
+        "100კგ-ზე მეტი",
+        "150კგ-ზე მეტი",
+        "200კგ-ზე მეტი"
+      ],
+      "correctAnswer": "50კგ-ზე მეტი",
+      "sourceRef": {
+        "page": 15,
+        "questionNumber": 58
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-59",
+      "prompt": "მოწყობილობები, რომლებიც შეიცავენ 3კგ და მეტ მაცივარგენტს, გარდა ჰერმეტული სისტემებისა, რომლებიც შეიცავენ 6კგ და ნაკლებ მაცივარაგენტს, უნდა შემოწმდეს გაჟონვაზე სულ მცირე ყოველ:",
+      "options": [
+        "3 თვეში ერთხელ",
+        "6 თვეში ერთხელ",
+        "9 თვეში ერთხელ",
+        "12 თვეში ერთხელ"
+      ],
+      "correctAnswer": "12 თვეში ერთხელ",
+      "sourceRef": {
+        "page": 15,
+        "questionNumber": 59
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-60",
+      "prompt": "მოწყობილობები, რომლებიც შეიცავენ 30კგ და მეტ მაცივარგენტს უნდა შემოწმდეს გაჟონვაზე სულ მცირე ყოველ:",
+      "options": [
+        "3 თვეში ერთხელ",
+        "6 თვეში ერთხელ",
+        "9 თვეში ერთხელ",
+        "12 თვეში ერთხელ"
+      ],
+      "correctAnswer": "6 თვეში ერთხელ",
+      "sourceRef": {
+        "page": 16,
+        "questionNumber": 60
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-61",
+      "prompt": "მოწყობილობები, რომლებიც შეიცავენ 300კგ და მეტ მაცივარგენტს უნდა შემოწმდეს გაჟონვაზე სულ მცირე ყოველ:",
+      "options": [
+        "3 თვეში ერთხელ",
+        "6 თვეში ერთხელ",
+        "9 თვეში ერთხელ",
+        "12 თვეში ერთხელ"
+      ],
+      "correctAnswer": "3 თვეში ერთხელ",
+      "sourceRef": {
+        "page": 16,
+        "questionNumber": 61
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-62",
+      "prompt": "სამაცივრო სისტემის რეკონსტრუქციის შემდეგ აუცილებელია:",
+      "options": [
+        "ჩაიხსნას ზედმეტი მილგაყვანილობა",
+        "შემოწმდეს ჩამკეტი არმატურის გამართულობა",
+        "დაიხშოს მილების ღია ბოლოები",
+        "შესრულდეს ყველა ჩამოთვლილი ქმედება"
+      ],
+      "correctAnswer": "შესრულდეს ყველა ჩამოთვლილი ქმედება",
+      "sourceRef": {
+        "page": 16,
+        "questionNumber": 62
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-63",
+      "prompt": "მაცივარაგენტის რა მინიმალური ტევადობის რესივერი უნდა აღიჭურვოს სითხის დონის მაჩვენებლით?",
+      "options": [
+        "100 კგ A1 ჯგუფის მაცივარაგენტისათვის",
+        "25 კგ A2, B1, B2 ჯგუფის მაცივარაგენტისათვის",
+        "2.5 კგ A3, B3 ჯგუფის მაცივარაგენტისათვის",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 16,
+        "questionNumber": 63
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-64",
+      "prompt": "რა ინფორმაციას უნდა მოიცავდეს სამაცივრო დანადგარზე განთავსებული საიდენტიფიკაციო ფირფიტა?",
+      "options": [
+        "დამამზადებლის ან დამმონტაჟებლის დასახელებას, დანადგარის მოდელს და სერიულ ნომერს",
+        "მაცივარაგენტის ტიპს და რაოდენობას",
+        "დამამზადებლის ან დამმონტაჟებლის დასახელებას, დანადგარის მოდელს, დამზადების წელს და სერიულ ნომერს, მაცივარაგენტის ტიპს და რაოდენობას, მაქსიმალურად დასაშვებ წნევას მაღალ და დაბალ მხარეს",
+        "დამზადების წელს"
+      ],
+      "correctAnswer": "დამამზადებლის ან დამმონტაჟებლის დასახელებას, დანადგარის მოდელს, დამზადების წელს და სერიულ ნომერს, მაცივარაგენტის ტიპს და რაოდენობას, მაქსიმალურად დასაშვებ წნევას მაღალ და დაბალ მხარეს",
+      "sourceRef": {
+        "page": 17,
+        "questionNumber": 64
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-65",
+      "prompt": "სამაცივრო სისტემის მონტაჟზე დოკუმენტი უნდა მოიცავდეს შემდეგ ინფორმაციას:",
+      "options": [
+        "მხოლოდ ინფორმაციას დამამზადებლის და დამმონტაჟებლის შესახებ",
+        "დადასტურებას, რომ მონტაჟი შესრულდა პროექტის მოთხოვნის შესაბამისად და სისტემა აღჭურვილია დამცავი და საკონტროლო ხელსაწყოებთ, ასევე ინფორმაციას ექსპლუატაციაში გაშვების შემდგომ დარეგულირებაზე.",
+        "ინფორმაციას დამამზადებლის და დამმონტაჟებლის შესახებ და დანადგარის ტექნიკურ მონაცემებს",
+        "ექსპლუატაციის ინსტრუქციას"
+      ],
+      "correctAnswer": "დადასტურებას, რომ მონტაჟი შესრულდა პროექტის მოთხოვნის შესაბამისად და სისტემა აღჭურვილია დამცავი და საკონტროლო ხელსაწყოებთ, ასევე ინფორმაციას ექსპლუატაციაში გაშვების შემდგომ დარეგულირებაზე.",
+      "sourceRef": {
+        "page": 17,
+        "questionNumber": 65
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-66",
+      "prompt": "რა მოთხოვნებს უნდა უკმაყოფილებდეს სამანქანო ან სააპარატო ოთახის კარები სსტ 70: 2013 საქართველოს სტანდარტის \"სამაცივრო სისტემების და თბური ტუმბოების მომსახურების უსაფრთხოებისა და გარემოს დაცვის მოთხოვნები\" მიხედვით?",
+      "options": [
+        "უნდა გააჩნდეს ზომები საკმარისი რაოდენობის ადამიანების თავისუფლად გასასვლელად",
+        "უნდა იყოს მჭიდროდ მიმაგრებული, თვითჩამკეტი და იღებოდეს ორივე მხრიდან",
+        "უნდა იყოს სულ მცირე ერთ საათიანი ცეცხლგამძლე კონსტრუქციის",
+        "ყველა ჩამოთვლილს"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილს",
+      "sourceRef": {
+        "page": 17,
+        "questionNumber": 66
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-67",
+      "prompt": "სად უნდა განთავსდეს მაცივარაგენტის სტაციონარული დეტექტორი?",
+      "options": [
+        "სათავსოს ყველაზე მაღალ წერტილში",
+        "სათავსოს ყველაზე დაბალ წერტილში",
+        "ყველაზე მაღალ წერტილში ჰაერზე მსუბუქი მაცივარაგენტის შემთხვევაში, ყველაზე დაბალ წერტილში ჰაერზე მძიმე მაცივარაგენტის შემთხვევაში",
+        "კომპრესორის გვერდით"
+      ],
+      "correctAnswer": "ყველაზე მაღალ წერტილში ჰაერზე მსუბუქი მაცივარაგენტის შემთხვევაში, ყველაზე დაბალ წერტილში ჰაერზე მძიმე მაცივარაგენტის შემთხვევაში",
+      "sourceRef": {
+        "page": 18,
+        "questionNumber": 67
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-68",
+      "prompt": "უსაფრთხოების რომელი ჯგუფის მაცივარაგენტის გამოყენების დროს არის აუცილებელი პერსონალისათვის დამცავი ხელთათმანებისა და სათვალის გამოყენება?",
+      "options": [
+        "ყველა ჯგუფის მაცივარაგენტის მისი თვისების მიუხედავად",
+        "B2",
+        "A2",
+        "A1 და B1"
+      ],
+      "correctAnswer": "ყველა ჯგუფის მაცივარაგენტის მისი თვისების მიუხედავად",
+      "sourceRef": {
+        "page": 18,
+        "questionNumber": 68
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-69",
+      "prompt": "სისტემაში არსებულ მაცივარაგენტებთან დაკავშირებული პირველადი დახმარების აღჭურვილობა და წამლები უნდა ინახებოდეს:",
+      "options": [
+        "სამანქანო ოთახში",
+        "სამანქანო ოთახის გარედან შესასვლელთან ახლოს",
+        "სამაცივრო საკანში",
+        "საოფისე ოთახში"
+      ],
+      "correctAnswer": "სამანქანო ოთახის გარედან შესასვლელთან ახლოს",
+      "sourceRef": {
+        "page": 18,
+        "questionNumber": 69
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-70",
+      "prompt": "B2 ჯგუფის მაცივარაგენტიანი სამაცივრო სისტემისათვის გამოიყენება შემდეგი მოთხოვნები:",
+      "options": [
+        "სისტემის რესივერმა უნდა დაიტიოს სამაცივრო სისტემაში ცირკულირებადი მაცივარაგენტის სრული რაოდენობა",
+        "მილგაყვანილობა და კოლექტორები უნდა შედუღდეს ან მიირჩილოს მილტუჩების გამოყენების გარეშე და ჩაიწყოს ბეტონის იატაკში",
+        "კოლექტორი და გამანაწილებელი მილები უნდა ჩალაგდეს გამოყოფილ გამანაწილებელ არხში, რომელიც იქნება შეერთებული სამანქანო ოთახთან",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 18,
+        "questionNumber": 70
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-71",
+      "prompt": "რა ინფორმაცია უნდა იყოს მუდმივად და სიმედოდ მიმაგრებული თხევადი მაცივარაგენტის ტუმბოზე?",
+      "options": [
+        "დამამზადებლის დასახელება და დამზადების წელი",
+        "მოდელის დასახელება და სერიული ნომერი",
+        "საპროექტო ან მაქსიმალურად დასაშვები წნევა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 19,
+        "questionNumber": 71
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-72",
+      "prompt": "ვინ უნდა განსაზღვროს მაქსიმალურად დასაშვები წნევა სამაცივრო სისტემის სხვადასხვა ნაწილისათვის?",
+      "options": [
+        "დამამზადებელმა დამკვეთის მოთხოვნის შესაბამისად",
+        "დამპროექტებელმა სამაცივრო სისტემის მიხედვით და ადგილობრივი პირობების გათვალისწინებით",
+        "მემონტაჟემ სამაცივრო სისტემის მიხედვით და ადგილობრივი პირობების გათვალისწინებით",
+        "არცერთმა ჩამოთვლილთაგან"
+      ],
+      "correctAnswer": "დამპროექტებელმა სამაცივრო სისტემის მიხედვით და ადგილობრივი პირობების გათვალისწინებით",
+      "sourceRef": {
+        "page": 19,
+        "questionNumber": 72
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-73",
+      "prompt": "რაზეა დამოკიდებული მილგაყვანილობის დამაგრების მანძილი?",
+      "options": [
+        "მილის მასალაზე",
+        "მილის კვეთის ფართზე",
+        "მილის სიგრძეზე",
+        "ყველა ჩამოთვლილზე"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილზე",
+      "sourceRef": {
+        "page": 19,
+        "questionNumber": 73
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-74",
+      "prompt": "რა შემთხვევაში შეიძლება მაცივარაგენტის მილების გატარება სავენტილაციო და ჰაერის კონდიცირების არხებში?",
+      "options": [
+        "არ შეიძლება არცერთ შემთხვევაში",
+        "შეიძლება A1 მაცვარაგენტის შემთხვევაში",
+        "ყველა შემთხვევაში, თუ არ გამოიყენება A3 ან B3 ჯგუფის მაცივარაგენტი",
+        "ყველა შემთხვევაში, თუ არ გამოიყენება ბუნებრივი მაცივარაგენტი"
+      ],
+      "correctAnswer": "არ შეიძლება არცერთ შემთხვევაში",
+      "sourceRef": {
+        "page": 19,
+        "questionNumber": 74
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-75",
+      "prompt": "რას ეწოდება მაცივარაგენტის ფარდობითი დანაკარგი?",
+      "options": [
+        "სისტემის დატენისას გაჟონილი მაცივარაგენტის რაოდენობის შეფარდებას სისტემაში არსებული მაცივარაგენტის სრულ რაოდენობასთან",
+        "სისტემაში რეალურად არსებული მაცივარაგენტის რაოდენობის შეფარდებას სისტემის ტექნიკური დოკუმენტაციით განსაზღვრულ რაოდენობასთან",
+        "ერთი წლის განმავლობაში სისტემიდან გაჟონილი მაცივარაგენტის რაოდენობის შეფარდებას სისტემაში არსებული მაცივარაგენტის სრულ რაოდენობასთან",
+        "გაჩერებული სისტემიდან გაჟონილი მაცივარაგენტის რაოდენობის შეფარდებას მუშა მდგომარეობაში მყოფი სისტემიდან გაჟონილი მაცივარაგენტის რაოდენობასთან"
+      ],
+      "correctAnswer": "ერთი წლის განმავლობაში სისტემიდან გაჟონილი მაცივარაგენტის რაოდენობის შეფარდებას სისტემაში არსებული მაცივარაგენტის სრულ რაოდენობასთან",
+      "sourceRef": {
+        "page": 20,
+        "questionNumber": 75
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-76",
+      "prompt": "როგორ მოწმდება უსაფრთოების ვენტილი, გახეთქვის ფირფიტა და ლღობადი საცობი?",
+      "options": [
+        "მხოლოდ ვიზუალურად",
+        "ვიზუალურად და გაჟონვაზე",
+        "მაქსიმალურად დასაშვებ წნევაზე",
+        "არ საჭიროებენ შემოწმებას"
+      ],
+      "correctAnswer": "ვიზუალურად და გაჟონვაზე",
+      "sourceRef": {
+        "page": 20,
+        "questionNumber": 76
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-77",
+      "prompt": "A3 ჯგუფის მაცივარაგენტის შემცველი აღჭურვილობის შეკეთების გზამკვლევიუნდა შეიცავდეს შემდეგ ინფორმაციას:",
+      "options": [
+        "ნორმალური ფუნქციონირების, გაშვების და გაჩერების წესებს",
+        "სისტემატური მომსახურების და შეკეთების წესებს ცალკეული ელემენტების უსაფრთხო გახსნის წესების ჩათვლით",
+        "უსაფრთხოების სისტემის და მისი ელემენტების ტესტირების წესებს",
+        "ყველა ჩამოთვლილს"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილს",
+      "sourceRef": {
+        "page": 20,
+        "questionNumber": 77
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-78",
+      "prompt": "რას ეწოდება \"კონტროლირებადი ნარჩენი\"?",
+      "options": [
+        "სისტემიდან ამოღებულ მაცივარაგენტს, ვიდრე მას ჩაუტარდება იდენტიფიკაცია",
+        "რეციკლირებულ მაცივარაგენტს",
+        "აღდგენილ მაცივარაგენტს",
+        "გასანადგურებელ მაცივარაგენტს"
+      ],
+      "correctAnswer": "სისტემიდან ამოღებულ მაცივარაგენტს, ვიდრე მას ჩაუტარდება იდენტიფიკაცია",
+      "sourceRef": {
+        "page": 21,
+        "questionNumber": 78
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-79",
+      "prompt": "სამაცივრო სისტემაში ნორმის შესაბამისი რაოდენობის მაცივარაგენტის ვიზუალური ინსპექტირება შეიძლება:",
+      "options": [
+        "სათვალთვალო მინით",
+        "დონის ინდიკატორით",
+        "ფუნქციონირების წნევით და ტემპერატურით",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 21,
+        "questionNumber": 79
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-80",
+      "prompt": "რა სიხშირით უნდა ჩატარდეს ფტორირებული მაცივარაგენტების სტაციონარული დეტექტორული სისტემის დაკალიბრება?",
+      "options": [
+        "ყოველთვიურად",
+        "6 ვეში ერთხელ",
+        "12 თვეში ერთხელ",
+        "არ საჭიროებს დაკალიბრებას"
+      ],
+      "correctAnswer": "12 თვეში ერთხელ",
+      "sourceRef": {
+        "page": 21,
+        "questionNumber": 80
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-81",
+      "prompt": "როდის შეიძლება სისტემიდან ამოღებული ფტორირებული მაცივარაგენტის იმავე სისტემაში გამოყენება მისი რეციკლირების გარეში?",
+      "options": [
+        "მას შემდეგ, რაც სისტემაში შეიცვალა ელექტრულად დაზიანებული ჰერმეტული ან ნახევრად ჰერმეტული კომპრესორი",
+        "თუ გამორიცხულია სისტემაში მჟავების, ტენის და მექანიკური დამაბინძურებლების არსებობა",
+        "მას შემდეგ, რაც სისტემაში შეიცვალა გამომშრობი ფილტრი",
+        "ყველა შემთხვევაში თერმოდინამიკა"
+      ],
+      "correctAnswer": "თუ გამორიცხულია სისტემაში მჟავების, ტენის და მექანიკური დამაბინძურებლების არსებობა",
+      "sourceRef": {
+        "page": 21,
+        "questionNumber": 81
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-82",
+      "prompt": "რომელი თერმოდინამიკური პარამეტრი იზომება გრადუსებში?",
+      "options": [
+        "წნევა",
+        "სიმკვრივე",
+        "ტემპერატურა",
+        "მოცულობა"
+      ],
+      "correctAnswer": "ტემპერატურა",
+      "sourceRef": {
+        "page": 22,
+        "questionNumber": 82
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-83",
+      "prompt": "რა ეწოდება სითბოს რაოდენობას, რომელიც ესაჭიროება ერთეული მასის სხეულის ერთი გრადუსით გათბობას ან გაციებას?",
+      "options": [
+        "თბოგამტარობა",
+        "თბოგადაცემა",
+        "თბოართმევა",
+        "კუთრი თბოტევადობა"
+      ],
+      "correctAnswer": "კუთრი თბოტევადობა",
+      "sourceRef": {
+        "page": 22,
+        "questionNumber": 83
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-84",
+      "prompt": "რა ეწოდება დროის ერთეულში შესრულებულ მუშაობას?",
+      "options": [
+        "სიბლანტე",
+        "სიხშირე",
+        "სიმძლავრე",
+        "სითბო"
+      ],
+      "correctAnswer": "სიმძლავრე",
+      "sourceRef": {
+        "page": 22,
+        "questionNumber": 84
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-85",
+      "prompt": "რა ეწოდება სითბოს რაოდენობას, რომელსაც შთანთქავს 1კგ თხევადი მაცივარაგენტი სრულად აორთქლებისას?",
+      "options": [
+        "კუთრი სიცივემწარმოებლურობა",
+        "თბოგადაცემა",
+        "თბოართმევა",
+        "კუთრი თბოტევადობა"
+      ],
+      "correctAnswer": "კუთრი სიცივემწარმოებლურობა",
+      "sourceRef": {
+        "page": 22,
+        "questionNumber": 85
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-86",
+      "prompt": "კრიტიკული ტემპერატურა არის ტემპერატურა",
+      "options": [
+        "რომლის ზევით ნივთიერება შეიძლება აფეთქდეს",
+        "რომლის ზევით შეუძლებელია ნივთიერების გათხევადება",
+        "რომლის ქვევით ნივთიერება მხოლოდ თხევად მდგომარეობაშია",
+        "რომლის ქვევით ნივთიერების მყარი და თხევადი ფაზა წონასწორობაშია"
+      ],
+      "correctAnswer": "რომლის ზევით შეუძლებელია ნივთიერების გათხევადება",
+      "sourceRef": {
+        "page": 23,
+        "questionNumber": 86
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-87",
+      "prompt": "ნორმალური დუღილის წერტილი არის:",
+      "options": [
+        "ტემპერატურა, რომელზეც ნივთიერება დუღს ატმოსფერული წნევის ქვეშ (1.01 ბარი)",
+        "მდგომარეობა, როდესაც ორთქლის ბუშტუკები ჩნდება მხოლოდ სითხის ზედაპირზე",
+        "მდგომარეობა, როდესაც ორთქლის ბუშტუკები ჩნდება სითხის მთელ მოცულობაში",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ტემპერატურა, რომელზეც ნივთიერება დუღს ატმოსფერული წნევის ქვეშ (1.01 ბარი)",
+      "sourceRef": {
+        "page": 23,
+        "questionNumber": 87
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-88",
+      "prompt": "აბსოლუტური ტემპერატურის საზომი ერთეულია:",
+      "options": [
+        "ცელსიუსის გრადუსი",
+        "ფარენგეიტის გრადუსი",
+        "კელვინი",
+        "სამივე"
+      ],
+      "correctAnswer": "კელვინი",
+      "sourceRef": {
+        "page": 23,
+        "questionNumber": 88
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-89",
+      "prompt": "როდესაც რომელიმე ნივთიერების ტემპერატურა თერმომეტრის ჩვენების მიხედვით უდრის 00C-ს, მაშინ მისი აბსოლუტური ტემპერატურაა:",
+      "options": [
+        "125.3K",
+        "360.0K",
+        "273.15K",
+        "80.5K"
+      ],
+      "correctAnswer": "273.15K",
+      "sourceRef": {
+        "page": 23,
+        "questionNumber": 89
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-90",
+      "prompt": "რას უდრის განსხვავება აბსოლუტურ და მანომეტრულ წნევებს შორის?",
+      "options": [
+        "2 ბარი",
+        "1 ბარი",
+        "0 ბარი",
+        "0.1 ბარი"
+      ],
+      "correctAnswer": "1 ბარი",
+      "sourceRef": {
+        "page": 24,
+        "questionNumber": 90
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-91",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი მიეკუთვნება ქფნ-ს (CFC)?",
+      "options": [
+        "R12",
+        "R22",
+        "R1234yf",
+        "R143a"
+      ],
+      "correctAnswer": "R12",
+      "sourceRef": {
+        "page": 24,
+        "questionNumber": 91
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "medium",
+        "underlineMatches": [
+          "manual"
+        ],
+        "notes": [
+          "Bold text information is not reliably exposed by pdfjs-dist for this file, so the fallback detector uses underline geometry.",
+          "Correct answer was confirmed manually."
+        ]
+      }
+    },
+    {
+      "id": "q-92",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი მიეკუთვნება წქფნ-ს (HCFC)?",
+      "options": [
+        "R12",
+        "R22",
+        "R134a",
+        "R1234yf"
+      ],
+      "correctAnswer": "R22",
+      "sourceRef": {
+        "page": 24,
+        "questionNumber": 92
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-93",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი მიეკუთვნება წფო-ს (HFO)?",
+      "options": [
+        "R12",
+        "R1234yf",
+        "R134a",
+        "R744"
+      ],
+      "correctAnswer": "R1234yf",
+      "sourceRef": {
+        "page": 24,
+        "questionNumber": 93
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-94",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი მიეკუთვნება წფნ-ს (HFC)?",
+      "options": [
+        "R12",
+        "R22",
+        "R134a",
+        "R744"
+      ],
+      "correctAnswer": "R134a",
+      "sourceRef": {
+        "page": 25,
+        "questionNumber": 94
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-95",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი მიეკუთვნება ნახშირწყალბადებს (HC)?",
+      "options": [
+        "R134a",
+        "R404A",
+        "R407C",
+        "R600a"
+      ],
+      "correctAnswer": "R600a",
+      "sourceRef": {
+        "page": 25,
+        "questionNumber": 95
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-96",
+      "prompt": "ჩამოთვლილთაგან რომელი ნარევი მიეკუთვნება აზეოტროპებს?",
+      "options": [
+        "R402",
+        "R502",
+        "R407C",
+        "R410A"
+      ],
+      "correctAnswer": "R502",
+      "sourceRef": {
+        "page": 25,
+        "questionNumber": 96
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-97",
+      "prompt": "ჩამოთვლილთაგან რომელი ნარევი მიეკუთვნება ზეოტროპებს?",
+      "options": [
+        "R404A",
+        "R500",
+        "R502",
+        "R507"
+      ],
+      "correctAnswer": "R404A",
+      "sourceRef": {
+        "page": 25,
+        "questionNumber": 97
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-98",
+      "prompt": "რომელ ნარევს უწოდებენ სერვისულს?",
+      "options": [
+        "ყველა ზეოტროპულ ნარევს",
+        "ყველა აზეოტროპულ ნარევს",
+        "ნარევს, რომლის ერთ-ერთ კომპონენტს წარმოადგენს R22",
+        "არცერთს ჩამოთვლილთაგან"
+      ],
+      "correctAnswer": "ნარევს, რომლის ერთ-ერთ კომპონენტს წარმოადგენს R22",
+      "sourceRef": {
+        "page": 26,
+        "questionNumber": 98
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-99",
+      "prompt": "როგორ უნდა დადგინდეს მაცივარაგენტის ტიპი?",
+      "options": [
+        "ჰალოიდური ლამპით",
+        "იდენტიფიკატორით",
+        "ჟონვის დეტექტორით",
+        "ყველა ჩამოთვლილით"
+      ],
+      "correctAnswer": "იდენტიფიკატორით",
+      "sourceRef": {
+        "page": 26,
+        "questionNumber": 99
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-100",
+      "prompt": "კაპილარულ მილში წნევის ვარდნას იწვევს:",
+      "options": [
+        "კედელთან ხახუნის ძალა",
+        "ნაკადის აჩქარება",
+        "ნაკადის მიმართულების შეცვლა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 26,
+        "questionNumber": 100
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-101",
+      "prompt": "რომელი თერმოდინამიკური პროცესი მიმდინარეობს კომპრესორში?",
+      "options": [
+        "მაცივარაგენტის შეკუმშვა",
+        "მაცივარაგენტის გადამეტხურება",
+        "მაცივარაგენტის აორთქლება",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "მაცივარაგენტის შეკუმშვა",
+      "sourceRef": {
+        "page": 26,
+        "questionNumber": 101
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-102",
+      "prompt": "რომელი თერმოდინამიკური პროცესი მიმდინარეობს კონდესატორში?",
+      "options": [
+        "მაცივარაგენტის შეკუმშვა",
+        "მაცივარაგენტის გათხევადება",
+        "მაცივარაგენტის აორთქლება",
+        "არცერთი ჩამოთვლილი"
+      ],
+      "correctAnswer": "მაცივარაგენტის გათხევადება",
+      "sourceRef": {
+        "page": 27,
+        "questionNumber": 102
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-103",
+      "prompt": "რომელი თერმოდინამიკური პროცესი მიმდინარეობს საორთქლებელში?",
+      "options": [
+        "მაცივარაგენტის შეკუმშვა",
+        "მაცივარაგენტის გათხევადება",
+        "მაცივარაგენტის აორთქლება",
+        "არცერთი ჩამოთვლილი"
+      ],
+      "correctAnswer": "მაცივარაგენტის აორთქლება",
+      "sourceRef": {
+        "page": 27,
+        "questionNumber": 103
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-104",
+      "prompt": "თუ დუღილის ტემპერატურა კლებულობს, კომპრესორის სიცივემწარმოებლურობა:",
+      "options": [
+        "იზრდება",
+        "მცირდება",
+        "რჩება უცვლელი",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაიზარდოს ან შემცირდეს"
+      ],
+      "correctAnswer": "მცირდება",
+      "sourceRef": {
+        "page": 27,
+        "questionNumber": 104
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-105",
+      "prompt": "მაცივარაგენტის სიჩქარე მილში დამოკიდებულია:",
+      "options": [
+        "მაცივარაგენტის სიმკვრივეზე",
+        "მაცივარაგენტის ნაკადის ხარჯზე",
+        "მილის შიგა დიამეტრზე",
+        "ყველა ჩამოთვლილზე"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილზე",
+      "sourceRef": {
+        "page": 27,
+        "questionNumber": 105
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-106",
+      "prompt": "თუ კონდენსაციის ტემპერატურა იზრდება, კომპრესორის სიცივემწარმოებლურობა:",
+      "options": [
+        "იზრდება",
+        "მცირდება",
+        "რჩება უცვლელი",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაიზარდოს ან შემცირდეს"
+      ],
+      "correctAnswer": "მცირდება",
+      "sourceRef": {
+        "page": 28,
+        "questionNumber": 106
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-107",
+      "prompt": "თუ ორთქლის გადამეტხურება ნორმალურ სიდიდეზე მეტად იზრდება, კომპრესორის სიცივემწარმოებლურობა:",
+      "options": [
+        "იზრდება",
+        "მცირდება",
+        "რჩება უცვლელი",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაიზარდოს ან შემცირდეს"
+      ],
+      "correctAnswer": "მცირდება",
+      "sourceRef": {
+        "page": 28,
+        "questionNumber": 107
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-108",
+      "prompt": "კონდესატორში გაცემული სითბო:",
+      "options": [
+        "ყოველთვის მეტია საორთქლებელში ართმეულ სითბოზე",
+        "ყოველთვის ნაკლებია საორთქლებელში ართმეულ სითბოზე",
+        "ყოველთვის ტოლია საორთქლებელში ართმეული სითბოსი",
+        "მეტია ან ნაკლები საორთქლებელში ართმეულ სითბოზე კონდენსატორის თბოცვლის ზედაპირის მიხედვით"
+      ],
+      "correctAnswer": "ყოველთვის მეტია საორთქლებელში ართმეულ სითბოზე",
+      "sourceRef": {
+        "page": 28,
+        "questionNumber": 108
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-109",
+      "prompt": "კონდენსატორში ზეოტროპული ნარევის კონდენსაცია მიმდინარეობს:",
+      "options": [
+        "ცვლად წნევაზე და ტემპერატურაზე",
+        "მუდმივ წნევაზე და ტემპერატურაზე",
+        "მუდმივ წნევაზე და ცვლად ტემპერატურაზე",
+        "ცვლად წნევაზე და მუდმივ ტემპერატურაზე"
+      ],
+      "correctAnswer": "მუდმივ წნევაზე და ცვლად ტემპერატურაზე",
+      "sourceRef": {
+        "page": 28,
+        "questionNumber": 109
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-110",
+      "prompt": "ფარდობითი ტენიანობის გასაზომად გამოიყენება:",
+      "options": [
+        "მანომეტრო",
+        "ფსიქრომეტრი",
+        "ბარომეტრო",
+        "ანემომეტრი"
+      ],
+      "correctAnswer": "ფსიქრომეტრი",
+      "sourceRef": {
+        "page": 29,
+        "questionNumber": 110
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-111",
+      "prompt": "მაცივარაგენტიდან გაზობრივ დამაბინძურებლებს შთანთქავს:",
+      "options": [
+        "აქტივირებული ნახშირბადი",
+        "აზოტი",
+        "ქლორი",
+        "წყალბადი"
+      ],
+      "correctAnswer": "აქტივირებული ნახშირბადი",
+      "sourceRef": {
+        "page": 29,
+        "questionNumber": 111
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-112",
+      "prompt": "რომელი სიდიდის საზომი ერთეულია Btu/სთ?",
+      "options": [
+        "მუშაობის",
+        "სითბოს რაოდენობის",
+        "ენერგიის",
+        "სიმძლავრის"
+      ],
+      "correctAnswer": "სიმძლავრის",
+      "sourceRef": {
+        "page": 29,
+        "questionNumber": 112
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-113",
+      "prompt": "სამაცივრო კონტურის რომელ წერტილში აქვს მაცივარაგენტს ყველაზე მაღალი ტემპერატურა?",
+      "options": [
+        "კომპრესორის გამოსასვლელში",
+        "კონდენსატორის გამოსასვლელში",
+        "რესივერში",
+        "საორთქლებლის შესასვლელში"
+      ],
+      "correctAnswer": "კომპრესორის გამოსასვლელში",
+      "sourceRef": {
+        "page": 29,
+        "questionNumber": 113
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-114",
+      "prompt": "მუდმივი კონდენსაციის ტემპერატურის პირობებში დუღილის ტემპერატურის მატებით სამაცივრო კოეფიციენტი:",
+      "options": [
+        "იზრდება",
+        "მცირდება",
+        "რჩება უცვლელი",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაიზარდოს ან შემცირდეს"
+      ],
+      "correctAnswer": "იზრდება",
+      "sourceRef": {
+        "page": 30,
+        "questionNumber": 114
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-115",
+      "prompt": "რას უდრის 1 სამაცივრო ტონა (TR)?",
+      "options": [
+        "24000Btu/სთ",
+        "18000Btu/სთ",
+        "3.5კვტ",
+        "5.4კვტ"
+      ],
+      "correctAnswer": "3.5კვტ",
+      "sourceRef": {
+        "page": 30,
+        "questionNumber": 115
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-116",
+      "prompt": "საორთქლებლში დაბალი წნევის თხევადი მაცივარგენტი გარდაიქმნება:",
+      "options": [
+        "მაღალი წნევის სითხედ",
+        "მაღალი წნევის ორთქლად",
+        "დაბალი წნევის სითხისა და ორთქლის ნარევად",
+        "დაბალი წნევის ორთქლად"
+      ],
+      "correctAnswer": "დაბალი წნევის ორთქლად",
+      "sourceRef": {
+        "page": 30,
+        "questionNumber": 116
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-117",
+      "prompt": "R744 მაცივარაგენტი არის:",
+      "options": [
+        "უფერო",
+        "არააალებადი",
+        "არატოქსიკური",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 30,
+        "questionNumber": 117
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-118",
+      "prompt": "სამაცივრო კოეფიციენტი ყოველთვის:",
+      "options": [
+        "ნაკლებია 1-ზე",
+        "მეტია 1-ზე",
+        "ტოლია 1-ის",
+        "შეიძლება იყოს ნებისმიერი"
+      ],
+      "correctAnswer": "მეტია 1-ზე",
+      "sourceRef": {
+        "page": 31,
+        "questionNumber": 118
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-119",
+      "prompt": "ჩამოთვლილთაგან რომელი თვისება არ არის სასურველი მაცივარაგენტისთვის?",
+      "options": [
+        "კარგი ხსნადობა ზეთთან",
+        "ნორმალურ პირობებში დუღილის დაბალი ტემპერატურა",
+        "აორთქლების დიდი კუთრი სითბო",
+        "კარგი ელექტროგამტარობა"
+      ],
+      "correctAnswer": "კარგი ელექტროგამტარობა",
+      "sourceRef": {
+        "page": 31,
+        "questionNumber": 119
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-120",
+      "prompt": "როგორ მოქმედებს გადამეტცივება სამაცივრო კოეფიციენტზე?",
+      "options": [
+        "ამცირებს",
+        "ზრდის",
+        "არ მოქმედებს",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაზარდოს ან შეამციროს"
+      ],
+      "correctAnswer": "ზრდის",
+      "sourceRef": {
+        "page": 31,
+        "questionNumber": 120
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-121",
+      "prompt": "მუდმივი დუღილის ტემპერატურის პირობებში კონდენსაციის ტემპერატურის დაწევით სამაცივრო კოეფიციენტი:",
+      "options": [
+        "იზრდება",
+        "მცირდება",
+        "რჩება უცვლელი",
+        "სხვადასხვა მაცივარაგენტისთვის შეიძლება გაიზარდოს ან შემცირდეს"
+      ],
+      "correctAnswer": "იზრდება",
+      "sourceRef": {
+        "page": 31,
+        "questionNumber": 121
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-122",
+      "prompt": "R717 არის:",
+      "options": [
+        "არატოქსიკური",
+        "არააალებადი",
+        "ძალიან ტოქსიკური და აალებადი",
+        "ტოქსიკური და არააალებადი"
+      ],
+      "correctAnswer": "ძალიან ტოქსიკური და აალებადი",
+      "sourceRef": {
+        "page": 32,
+        "questionNumber": 122
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-123",
+      "prompt": "როგორ იცვლება ელექტროენერგიის ხარჯი, როცა დაჭირხვნის წნევა მატულობს?",
+      "options": [
+        "არ იცვლება",
+        "მცირდება",
+        "იზრდება",
+        "დამოკიდებულია კომპრესორის ძრავის ტიპზე"
+      ],
+      "correctAnswer": "იზრდება",
+      "sourceRef": {
+        "page": 32,
+        "questionNumber": 123
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-124",
+      "prompt": "როგორ იცვლება მაცივარაგენტის მასური ხარჯი, როცა შეწოვის წნევა მატულობს?",
+      "options": [
+        "მცირდება",
+        "იზრდება",
+        "არ იცვლება",
+        "დამოკიდებულია მაცივარაგენტის ტიპზე"
+      ],
+      "correctAnswer": "იზრდება",
+      "sourceRef": {
+        "page": 32,
+        "questionNumber": 124
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-125",
+      "prompt": "რა აერთიანებს სამაცივრო მოწყობილობებს, ჰაერის კონდიციონერებს და თბურ ტუმბოებს?",
+      "options": [
+        "ყველა მათგანში სრულდება შებრუნებული თერმოდინამიკური ციკლი, რომლის დროსაც სითბო გადაეცემა უფრო თბილი გარემოდან უფრო ცივს",
+        "ყველა მათგანის დანიშნულებაა გარემოს ტემპერატურაზე დაბალი ტემპერატურის მქონე გარემოს შექმნა",
+        "ყველა მათგანში ელექტროენერგია გარდაიქმნება თბურ ენერგიად",
+        "არაფერი აქვთ საერთო"
+      ],
+      "correctAnswer": "ყველა მათგანში სრულდება შებრუნებული თერმოდინამიკური ციკლი, რომლის დროსაც სითბო გადაეცემა უფრო თბილი გარემოდან უფრო ცივს",
+      "sourceRef": {
+        "page": 32,
+        "questionNumber": 125
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-126",
+      "prompt": "მაცივარაგენტის რა მახასიათებლები განსაზღვრავს სამაცივრო სისტემის სრულ სიცივემწარმოებლურობას?",
+      "options": [
+        "აორთქლების კუთრი სითბო",
+        "კუთრი თბოტევადობა",
+        "სიმკვრივე",
+        "ყველა ჩამოთვლილი მომსახურების თანამედროვე პრაქტიკა"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი მომსახურების თანამედროვე პრაქტიკა",
+      "sourceRef": {
+        "page": 33,
+        "questionNumber": 126
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-127",
+      "prompt": "მაცივრის ძირითადი ელემენტებია:",
+      "options": [
+        "კომპრესორი და კონდენსატორი",
+        "საორთქლებელი და კონდენსატორი",
+        "საორთქლებელი და თ.მ.ვ.",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 33,
+        "questionNumber": 127
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-128",
+      "prompt": "უმარტივესი ორთქლის კომპრესიული მაცივარი-მანქანის მუშა ციკლი შედგება შემდეგი პროცესებისგან:",
+      "options": [
+        "აორთქლება და კონდენსაცია",
+        "შეკუმშვა და აორთქლება",
+        "შეკუმშვა და გაფართოვება",
+        "შეკუმშვა, კონდენსაცია, გაფართოვება და აორთქლება"
+      ],
+      "correctAnswer": "შეკუმშვა, კონდენსაცია, გაფართოვება და აორთქლება",
+      "sourceRef": {
+        "page": 33,
+        "questionNumber": 128
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-129",
+      "prompt": "რა სახის სამაცივრო ზეთი გამოიყენება R134a-ზე მომუშავე სამაცივრო აგრეგატებში?",
+      "options": [
+        "პოლიეთერული (POE)",
+        "მინერალური (MO)",
+        "მინერალური + ალკილბენზოლური (MA)",
+        "პოლიალფაოლეფინური (PAO"
+      ],
+      "correctAnswer": "პოლიეთერული (POE)",
+      "sourceRef": {
+        "page": 33,
+        "questionNumber": 129
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-130",
+      "prompt": "რომელი მათგანი არ არის თავსებადი მინერალურ ზეთთან?",
+      "options": [
+        "R12",
+        "R22",
+        "R134a",
+        "R502"
+      ],
+      "correctAnswer": "R134a",
+      "sourceRef": {
+        "page": 34,
+        "questionNumber": 130
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-131",
+      "prompt": "რომელი გაზით უნდა მოვახდინოთ სამაცივრო სისტემის გამოშრობა?",
+      "options": [
+        "აზოტით",
+        "სისტემის შესაბამისი მაცივარაგენტით",
+        "ჟანგბადით",
+        "არცერთი ჩამოთვლილით"
+      ],
+      "correctAnswer": "აზოტით",
+      "sourceRef": {
+        "page": 34,
+        "questionNumber": 131
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-132",
+      "prompt": "ტენისგან დაბინძურებული სისტემის გასუფთავებისათვის საჭიროა:",
+      "options": [
+        "სისტემის გათბობა",
+        "სულ მცირე 0.03 ბარი ვაკუუმის შექმნა",
+        "24 საათით ვაკუუმის შენარჩუნება",
+        "გრემოს ტემპერატურაზე ტენის აორთქლებისათვის საკმარისი ვაკუუმის შექმნა"
+      ],
+      "correctAnswer": "გრემოს ტემპერატურაზე ტენის აორთქლებისათვის საკმარისი ვაკუუმის შექმნა",
+      "sourceRef": {
+        "page": 34,
+        "questionNumber": 132
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-133",
+      "prompt": "რომელი კომპონენტი აქვთ საერთო კომპრესიულ და აბსორბციულ სამაცივრო სისტემებს?",
+      "options": [
+        "საორთქლებელი",
+        "აბსორბერი",
+        "კომპრესორი",
+        "გენერატორი"
+      ],
+      "correctAnswer": "საორთქლებელი",
+      "sourceRef": {
+        "page": 34,
+        "questionNumber": 133
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-134",
+      "prompt": "რას უდრის რეციკლირებისათვის განკუთვნილ მაცივარაგენტში შერეული სხვა მაცივარაგენტის დასაშვები რაოდენობა?",
+      "options": [
+        "წონის 0.2%",
+        "წონის 2%",
+        "წონის 5%",
+        "წონის 10%"
+      ],
+      "correctAnswer": "წონის 2%",
+      "sourceRef": {
+        "page": 35,
+        "questionNumber": 134
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-135",
+      "prompt": "რას უდრის მრავალჯერადი ბალონის მაცივარაგენტით უსაფრთხო შევსების ნორმა?",
+      "options": [
+        "60%",
+        "75%",
+        "80%",
+        "100%"
+      ],
+      "correctAnswer": "80%",
+      "sourceRef": {
+        "page": 35,
+        "questionNumber": 135
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-136",
+      "prompt": "კომპრესიულ სამაცივრო სისტემაში მაცივარაგენტის გადამეტხურებას ადგილი აქვს:",
+      "options": [
+        "კომპრესორის შემდეგ",
+        "კონდენსატორის შემდეგ",
+        "კაპილარული მილის შემდეგ",
+        "საორთქლებლის შემდეგ"
+      ],
+      "correctAnswer": "საორთქლებლის შემდეგ",
+      "sourceRef": {
+        "page": 35,
+        "questionNumber": 136
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-137",
+      "prompt": "სად მდებარეობს მაცივარაგენტის წნევის დამგდები მოწყობილობა (თ.მ.ვ. ან კაპილარული მილი?",
+      "options": [
+        "საორთლებლის შემდეგ",
+        "საორთლებლის წინ",
+        "კომპრესორის შემდეგ",
+        "კონდესატორის წინ"
+      ],
+      "correctAnswer": "საორთლებლის წინ",
+      "sourceRef": {
+        "page": 35,
+        "questionNumber": 137
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-138",
+      "prompt": "ჩამოთვლილთაგან რომელი ქმედებაა \"მაცივარაგენტის შეგროვება\"?",
+      "options": [
+        "მაცივარაგენტის სისტემიდან ამოღება შენახვისათვის და შემდგომი გამოყენებისათვის",
+        "მაცივარაგენტის ატმოსფეროში გაშვება",
+        "მაცივარაგენტის დაყვანა პირვანდელ სახემდე",
+        "მაცივარაგენტის მყარი ნაწილაკებისგან, ტენისგან, მჟავებისგან და ზეთისგან გასუფთავება"
+      ],
+      "correctAnswer": "მაცივარაგენტის სისტემიდან ამოღება შენახვისათვის და შემდგომი გამოყენებისათვის",
+      "sourceRef": {
+        "page": 36,
+        "questionNumber": 138
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-139",
+      "prompt": "ჩამოთვლილთაგან რომელი ქმედებაა \"მაცივარაგენტის რეციკლირება\"?",
+      "options": [
+        "მაცივარაგენტის სისტემიდან ამოღება შენახვისათვის და შემდგომი გამოყენებისათვის",
+        "მაცივარაგენტის ატმოსფეროში გაშვება",
+        "მაცივარაგენტის დაყვანა პირვანდელ სახემდე",
+        "მაცივარაგენტის მყარი ნაწილაკებისგან, ტენისგან, მჟავებისგან და ზეთისგან გასუფთავება"
+      ],
+      "correctAnswer": "მაცივარაგენტის მყარი ნაწილაკებისგან, ტენისგან, მჟავებისგან და ზეთისგან გასუფთავება",
+      "sourceRef": {
+        "page": 36,
+        "questionNumber": 139
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-140",
+      "prompt": "ჩამოთვლილთაგან რომელი ქმედებაა \"მაცივარაგენტის აღდგენა\"?",
+      "options": [
+        "მაცივარაგენტის სისტემიდან ამოღება შენახვისათვის და შემდგომი გამოყენებისათვის",
+        "მაცივარაგენტის ატმოსფეროში გაშვება",
+        "მაცივარაგენტის დაყვანა პირვანდელ სახემდე",
+        "მაცივარაგენტის მყარი ნაწილაკებისგან, ტენისგან, მჟავებისგან და ზეთისგან გასუფთავება"
+      ],
+      "correctAnswer": "მაცივარაგენტის დაყვანა პირვანდელ სახემდე",
+      "sourceRef": {
+        "page": 36,
+        "questionNumber": 140
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-141",
+      "prompt": "რომელი ქმედებაა დაუშვებელი?",
+      "options": [
+        "მაცივარაგენტის სისტემიდან ამოღება შენახვისათვის და შემდგომი გამოყენებისათვის",
+        "მაცივარაგენტის ატმოსფეროში გაშვება",
+        "მაცივარაგენტის დაყვანა პირვანდელ სახემდე",
+        "მაცივარაგენტის მყარი ნაწილაკებისგან, ტენისგან, მჟავებისგან და ზეთისგან გასუფთავება"
+      ],
+      "correctAnswer": "მაცივარაგენტის ატმოსფეროში გაშვება",
+      "sourceRef": {
+        "page": 36,
+        "questionNumber": 141
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-142",
+      "prompt": "რას ნიშნავს \"უბრალო შეცვლა\" (\"დროპ-ინი\")?",
+      "options": [
+        "სისტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება ზეთი კომპრესორში, თ.მ.ვ. და ფილტრი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება კომპრესორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება საორთქლებელი და კონდენსატორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც სისტემაში მაცივარაგენტის მეტი არაფერი იცვლება"
+      ],
+      "correctAnswer": "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც სისტემაში მაცივარაგენტის მეტი არაფერი იცვლება",
+      "sourceRef": {
+        "page": 37,
+        "questionNumber": 142
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-143",
+      "prompt": "რას ნიშნავს \"რეტროფიტი\"?",
+      "options": [
+        "სისტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება ზეთი კომპრესორში, თ.მ.ვ. და ფილტრი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება კომპრესორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება საორთქლებელი და კონდენსატორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც სისტემაში მაცივარაგენტის მეტი არაფერი იცვლება"
+      ],
+      "correctAnswer": "სისტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება ზეთი კომპრესორში, თ.მ.ვ. და ფილტრი",
+      "sourceRef": {
+        "page": 37,
+        "questionNumber": 143
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-144",
+      "prompt": "რას ნიშნავს \"გადაიარაღება\"?",
+      "options": [
+        "სისტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება ზეთი კომპრესორში, თ.მ.ვ. და ფილტრი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება კომპრესორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება საორთქლებელი და კონდენსატორი",
+        "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც სისტემაში მაცივარაგენტის მეტი არაფერი იცვლება"
+      ],
+      "correctAnswer": "სიტემის გადაყვანა ალტერნატიულ მაცივარაგენტზე, როდესაც იცვლება კომპრესორი",
+      "sourceRef": {
+        "page": 37,
+        "questionNumber": 144
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-145",
+      "prompt": "სისტემაში მაცივარაგენტის ნაკლებობამ შეიძლება გამოიწვიოს:",
+      "options": [
+        "საორთქლებლის არასრული გაცივება",
+        "ბუშტუკები სათვალთვალო მინაში",
+        "სიცივემწარმოებლურობის შემცირება",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 38,
+        "questionNumber": 145
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-146",
+      "prompt": "საორთქლებლის ვენტილიატორის დაზიანებამ შეიძლება გამოიწვიოს:",
+      "options": [
+        "დუღილის ტემპერატურის შემცირება",
+        "საორთქლებლის არასრული გაცივება",
+        "თხევადი მაცივარაგენტის კომპრესორში მოხვედრა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "თხევადი მაცივარაგენტის კომპრესორში მოხვედრა",
+      "sourceRef": {
+        "page": 38,
+        "questionNumber": 146
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-147",
+      "prompt": "სამაცივრო სისტემის თბოიზოლაციის დანიშნულებაა:",
+      "options": [
+        "სითბოს კარგი გატარება",
+        "რაც შეიძლება ნაკლები სითბოს გატარება",
+        "სითბოს აკუმულირება",
+        "სითბოს არინება"
+      ],
+      "correctAnswer": "რაც შეიძლება ნაკლები სითბოს გატარება",
+      "sourceRef": {
+        "page": 38,
+        "questionNumber": 147
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-148",
+      "prompt": "თბური ტუმბო არის მოწყობილობა, რომლის მეშვეობითაც:",
+      "options": [
+        "გარე ჰაერის სითბო მიეწოდება სათავსოს შიგა ჰაერს",
+        "ითბოს ნაკადი იცვლის მიმართულებას",
+        "მაცივარაგენტის ნაკადი იცვლის მიმართულებას",
+        "თბილი წყალი გადადის ერთი ჭურჭლიდან მეორეში"
+      ],
+      "correctAnswer": "გარე ჰაერის სითბო მიეწოდება სათავსოს შიგა ჰაერს",
+      "sourceRef": {
+        "page": 38,
+        "questionNumber": 148
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-149",
+      "prompt": "რა ფუნქციას ასრულებს თ.მ.ვ. სამაცივრო სისტემაში?",
+      "options": [
+        "მაცივარაგენტის დონის მაჩვენებლის",
+        "ჟონვის დეტექტორის",
+        "ზეთის მაჩვენებლის",
+        "საორთქლებლის დაბალი წნევის თხევადი მაცივარაგენტით შევსების რეგულირების საშუალებას"
+      ],
+      "correctAnswer": "საორთქლებლის დაბალი წნევის თხევადი მაცივარაგენტით შევსების რეგულირების საშუალებას",
+      "sourceRef": {
+        "page": 39,
+        "questionNumber": 149
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-150",
+      "prompt": "კონდესატორის წიბოების გაჭუჭყიანება იწვევს:",
+      "options": [
+        "წნევათა სხვაობის ზრდას",
+        "სიცივემწარმოებლობის დაქვეითებას",
+        "მაღალი წნევის მხარეს მილების გახურებას",
+        "ყველა ჩამოთვლილს"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილს",
+      "sourceRef": {
+        "page": 39,
+        "questionNumber": 150
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-151",
+      "prompt": "სისტემაში გამომშრობი ფილტრის გაჭუჭყიანების ნიშანია:",
+      "options": [
+        "წნევათა სხვაობის შემცირება",
+        "გამომშრობი ფილტრის გაცივება",
+        "სიცივემწარმოებლობის ზრდა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "გამომშრობი ფილტრის გაცივება",
+      "sourceRef": {
+        "page": 39,
+        "questionNumber": 151
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-152",
+      "prompt": "მაღალი წნევის რელეს მიერ კომპრესორის გათიშვა შეიძლება გამოიწვიოს:",
+      "options": [
+        "კონდესატორის ვენტილატორის დაზიანებამ",
+        "გამომშრობი ფილტრის გაჭუჭყიანებამ",
+        "მაღალი წნევის რელეს მწყობრიდან გამოსვლამ",
+        "ყველა ჩამოთვლილმა"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილმა",
+      "sourceRef": {
+        "page": 39,
+        "questionNumber": 152
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-153",
+      "prompt": "რა მასალის მილები გამოიყენება ამიაკის სამაცივრო სისტემებში?",
+      "options": [
+        "ნაჭედი რკინა ან სხმული ფოლადი",
+        "ალუმინი",
+        "სპილენძი",
+        "თითბერი"
+      ],
+      "correctAnswer": "ნაჭედი რკინა ან სხმული ფოლადი",
+      "sourceRef": {
+        "page": 40,
+        "questionNumber": 153
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-154",
+      "prompt": "რა აირი გამოიყენება სამაცივრო სისტემის ჰერმეტულობის შესამოწმებლად, ვიდრე ის შეივსება მაცივარაგენტით?",
+      "options": [
+        "მშრალი ჟანგბადი",
+        "მშრალი ნახშირორჟანგი",
+        "მშრალი წყალბადი",
+        "მშრალი აზოტი"
+      ],
+      "correctAnswer": "მშრალი აზოტი",
+      "sourceRef": {
+        "page": 40,
+        "questionNumber": 154
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-155",
+      "prompt": "დაბალი წნევის რელე თიშავს კომპრესორს, როდესაც:",
+      "options": [
+        "შეწოვის წნევა ეცემა დასაშვებ სიდიდეზე დაბლა",
+        "დაჭირხვნის წნევა ეცემა დასაშვებ სიდიდეზე დაბლა",
+        "შეწოვის ან დაჭირხვნის წნევა ეცემა დასაშვებ სიდიდეზე დაბლა",
+        "შეწოვის ან დაჭირხვნის წნევა იზრდება დასაშვებ სიდიდეზე მაღლა"
+      ],
+      "correctAnswer": "შეწოვის წნევა ეცემა დასაშვებ სიდიდეზე დაბლა",
+      "sourceRef": {
+        "page": 40,
+        "questionNumber": 155
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-156",
+      "prompt": "სამაცივრო სისტემის მაღალ და დაბალ მხარეს შორის წნევათა სხვაობას კომპრესორთან ერთად უზრუნველყოფს:",
+      "options": [
+        "სოლენოიდური ვენტილი",
+        "თ.მ.ვ.",
+        "გამომშრობი ფილტრი",
+        "ცხელი გაზის მაყუჩი"
+      ],
+      "correctAnswer": "თ.მ.ვ.",
+      "sourceRef": {
+        "page": 40,
+        "questionNumber": 156
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-157",
+      "prompt": "შეწოვის ხაზში მაქსიმალურად დასაშვები რეკომენდირებული სიჩქარეა:",
+      "options": [
+        "20მ/წ",
+        "15მ/წ",
+        "10მ/წ",
+        "5მ/წ"
+      ],
+      "correctAnswer": "20მ/წ",
+      "sourceRef": {
+        "page": 41,
+        "questionNumber": 157
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-158",
+      "prompt": "მაცივარაგენტის ორთქლის არსებობა ძალიან არასასურველია:",
+      "options": [
+        "კომპრესორის შესასვლელში",
+        "კონდენსატორის შესასვლელში",
+        "თ.მ.ვ.-ს შესასვლელში",
+        "არცერთში ჩამოთვლილთაგან"
+      ],
+      "correctAnswer": "თ.მ.ვ.-ს შესასვლელში",
+      "sourceRef": {
+        "page": 41,
+        "questionNumber": 158
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-159",
+      "prompt": "ჩამოთვლილთაგან რომელმა მაცივარაგენტმა შეიძლება შეცვალოს R22 \"უბრალო შეცვლით\" (დროპ-ინით):",
+      "options": [
+        "R417A",
+        "R410A",
+        "R404A",
+        "R407C"
+      ],
+      "correctAnswer": "R417A",
+      "sourceRef": {
+        "page": 41,
+        "questionNumber": 159
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-160",
+      "prompt": "ხახუნზე მინიმალური დანაკარგებისათვის კონდიცირების არხულ სისტემაში ჰაერის სიჩქარე არხში უნდა იყოს:",
+      "options": [
+        "მაღალი",
+        "საშუალო",
+        "გონივრულად დაბალი",
+        "ძალიან დაბალი"
+      ],
+      "correctAnswer": "გონივრულად დაბალი",
+      "sourceRef": {
+        "page": 41,
+        "questionNumber": 160
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-161",
+      "prompt": "გათბობის რეჟიმში სპლიტ-კონდიციონერის გარე ბლოკი არის:",
+      "options": [
+        "კონდესატორი",
+        "საორთქლებელი",
+        "ან კონდენსატორი, ან საორთქლებელი",
+        "ჰაერის გამათბობელი"
+      ],
+      "correctAnswer": "საორთქლებელი",
+      "sourceRef": {
+        "page": 42,
+        "questionNumber": 161
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-162",
+      "prompt": "დაკეტილი თ.მ.ვ.-ს ან გაჭედილი კაპილარული მილის შედეგია:",
+      "options": [
+        "შეწოვის წნევის მკვეთრი დაცემა",
+        "გამორთულ სამაცივრო სისტემაში წნევათა სხვაობის დიდი ხნით შენარჩუნება",
+        "დაჭირხვნის წნევის მკვეთრი ზრდა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 42,
+        "questionNumber": 162
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-163",
+      "prompt": "თ.მ.ვ.-ს მგრძნობიარე ელემენტის არასწორმა მონტაჟმა ან ცუდმა კონტაქტმა მილთან შეიძლება გამოიწვიოს:",
+      "options": [
+        "თხევადი მაცივარაგენტის მოხვედრა კომპრესორში",
+        "შეწოვის წნევის მკვეთრი დაცემა",
+        "კონდენსაციის ტემპერატურის გაზრდა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "თხევადი მაცივარაგენტის მოხვედრა კომპრესორში",
+      "sourceRef": {
+        "page": 42,
+        "questionNumber": 163
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-164",
+      "prompt": "დგუშიანი კომპრესორის სარქველების დაზიანების ნიშანია:",
+      "options": [
+        "დაჭირხვნის წნევის მკვეთრი ზრდა",
+        "დუღილის ტემპერატურის დაწევა",
+        "წნევათა შორის სხვაობის სიმცირე ან არარსებობა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "წნევათა შორის სხვაობის სიმცირე ან არარსებობა",
+      "sourceRef": {
+        "page": 42,
+        "questionNumber": 164
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-165",
+      "prompt": "ჩამოთვლილთაგან რომელი ქმედება უნდა შეასრულოს ტექნიკოსმა სამაცივო მოწყობილობის, ჰაერის კონდიციონერის ან თბური ტუმბოს მომსახურების დროს?",
+      "options": [
+        "გამოიყენოს დამცავი ხელთათმანები მაცივარაგენტის შეგროვების ან გადატუმბვის დროს",
+        "გამორთოს მოწყობილობა ელექტროქსელიდან სარემონტო სამუშაოების დაწყებამდე",
+        "ამოიღოს მაცივარაგენტი სისტემიდან სისტემის გახსნამდე",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 43,
+        "questionNumber": 165
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-166",
+      "prompt": "ჩამოთვლილთაგან რომელი ქმედება არ უნდა შეასრულოს ტექნიკოსმა სამაცივო მოწყობილობის, ჰაერის კონდიციონერის ან თბური ტუმბოს მომსახურების დროს?",
+      "options": [
+        "დაცალოს მაცივარაგენტისგან დრეკადი მილები მათ ჩახსნამდე",
+        "შეავსოს მაცივარაგენტით სამაცივრო სისტემა, რომელსაც დარღვეული აქვს ჰერმეტულობა",
+        "გამოიყენოს მშრალი აზოტი სისტემის გასაქრევად და წნევაზე შესამოწმებლად",
+        "გამოიყენოს ელექტრონული ჟონვის დეტექტორი მაცივარაგენტის ჟონვის ადგილის დასადგენად"
+      ],
+      "correctAnswer": "შეავსოს მაცივარაგენტით სამაცივრო სისტემა, რომელსაც დარღვეული აქვს ჰერმეტულობა",
+      "sourceRef": {
+        "page": 43,
+        "questionNumber": 166
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-167",
+      "prompt": "ლითიუმის ბრომიდის აბსორბციულ სამაცივრო სისტემაში:",
+      "options": [
+        "ლითიუმის ბრომიდი არის აბსორბენტი და წყალი -მაცივარაგენტი",
+        "ლითიუმის ბრომიდი არის მაცივარაგენტი და წყალი - აბსორბენტი",
+        "ლითიუმის ბრომიდი არის მაცივარაგენტი და ამიაკი -აბსორბენტი",
+        "ლითიუმის ბრომიდი არის აბსორბენტი და ამიაკი -მაცივარაგენტი"
+      ],
+      "correctAnswer": "ლითიუმის ბრომიდი არის აბსორბენტი და წყალი -მაცივარაგენტი",
+      "sourceRef": {
+        "page": 43,
+        "questionNumber": 167
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-168",
+      "prompt": "ამიაკის აბსორბციულ სამაცივრო სისტემაში:",
+      "options": [
+        "ლითიუმის ბრომიდი არის მაცივარაგენტი და ამიაკი აბსორბენტი",
+        "ლითიუმის ბრომიდი არის აბსორბენტი და ამიაკი მაცივარაგენტი",
+        "ამიაკი არის მაცივარაგნეტი და წყალი აბსორბენტი",
+        "ამიაკი არის აბსორბენტი და წყალი მაცივარაგენტი"
+      ],
+      "correctAnswer": "ამიაკი არის მაცივარაგნეტი და წყალი აბსორბენტი",
+      "sourceRef": {
+        "page": 43,
+        "questionNumber": 168
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-169",
+      "prompt": "სამაცივრო სისტემაში მაცივარაგენტის ნაკადი რეგულირდება:",
+      "options": [
+        "არაინვენტორული კომპრესორით",
+        "კონდენსატორით",
+        "საორთქლებლით",
+        "თერმომარეგულირებელი ვენტილით"
+      ],
+      "correctAnswer": "თერმომარეგულირებელი ვენტილით",
+      "sourceRef": {
+        "page": 44,
+        "questionNumber": 169
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-170",
+      "prompt": "ჩამოთვლითაგან რომელი მაცივარაგენტი გამოიყენება აბსორბციულ სამაცივრო სისტემაში?",
+      "options": [
+        "R22",
+        "R717",
+        "R410A",
+        "R744"
+      ],
+      "correctAnswer": "R717",
+      "sourceRef": {
+        "page": 44,
+        "questionNumber": 170
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-171",
+      "prompt": "ჩამოთვლითაგან რომელი მაცივარაგენტი გამოიყენება საოჯახო მაცივრებში?",
+      "options": [
+        "R744",
+        "R22",
+        "R600a",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "R600a",
+      "sourceRef": {
+        "page": 44,
+        "questionNumber": 171
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-172",
+      "prompt": "აბსორბციულ საოჯახო მაცივარში გამოყენებული მუშა ნივთიერებებია:",
+      "options": [
+        "ამიაკი და წყალბადი",
+        "ამიაკი და წყალი",
+        "ამიაკი, წყალი და წყალბადი",
+        "წყალი და წყალბადი"
+      ],
+      "correctAnswer": "ამიაკი, წყალი და წყალბადი",
+      "sourceRef": {
+        "page": 44,
+        "questionNumber": 172
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-173",
+      "prompt": "ჩამოთვლილთაგან რომელი გამაფართოვებელი მოწყობილობა გამოიყენება ზამთარი-ზაფხული ტიპის სპლიტ-კონდიციონერში?",
+      "options": [
+        "თ.მ.ვ.",
+        "კაპილარული მილი",
+        "ელექტროგამაფართოვებელი ვენტილი",
+        "დეტანდერი"
+      ],
+      "correctAnswer": "კაპილარული მილი",
+      "sourceRef": {
+        "page": 44,
+        "questionNumber": 173
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-174",
+      "prompt": "როტაციული კომპრესორები გამოიყენება, როდესაც მოთხოვნილია მაცივარაგენტის:",
+      "options": [
+        "დიდი მიწოდება და მაღალი კონდენსაციის წნევა",
+        "მცირე მიწოდება და მაღალი კონდენსაციის წნევა",
+        "მცირე მიწოდება და დაბალი კონდენსაციის წნევა",
+        "დიდი მიწოდება და დაბალი კონდენსაციის წნევა"
+      ],
+      "correctAnswer": "დიდი მიწოდება და დაბალი კონდენსაციის წნევა",
+      "sourceRef": {
+        "page": 45,
+        "questionNumber": 174
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-175",
+      "prompt": "ტემპერატურის სხვაობა საორთქლებელში დუღილის ტემპერატურასა და გასაცივებელ გარემოს ტემპერატურას შორის უნდა იყოს: 0",
+      "options": [
+        "25C და მეტი 00",
+        "რაც შეიძლება ნაკლები (3C-დან 10C-მდე) 0",
+        "0C",
+        "არცერთი ჩამოთვლილი"
+      ],
+      "correctAnswer": "რაც შეიძლება ნაკლები (3C-დან 10C-მდე) 0",
+      "sourceRef": {
+        "page": 45,
+        "questionNumber": 175
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-176",
+      "prompt": "შეწოვის მილის კვეთი:",
+      "options": [
+        "მეტია დაჭირხვნის მილის კვეთზე",
+        "ტოლია დაჭირხვნის მილის კვეთის",
+        "ნაკლებია დაჭირხვნის მილის კვეთზე",
+        "მეტია ან ნაკლები სამაცივრო სისტემის სიცივემწარმოებლურობის მიხედვით"
+      ],
+      "correctAnswer": "მეტია დაჭირხვნის მილის კვეთზე",
+      "sourceRef": {
+        "page": 45,
+        "questionNumber": 176
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-177",
+      "prompt": "მაცივარაგენტში არსებული ტენი მოქმედებს:",
+      "options": [
+        "კომპრესორზე",
+        "კონდენსატორზე",
+        "კაპილარულ მილზე",
+        "საორთქლებელზე"
+      ],
+      "correctAnswer": "კაპილარულ მილზე",
+      "sourceRef": {
+        "page": 45,
+        "questionNumber": 177
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-178",
+      "prompt": "სამაცივრო სისტემის რომელ კომპონენტში ხდება თხევადი მაცივარაგენტის გადამეტცივება?",
+      "options": [
+        "კონდენსატორში",
+        "კომპრესორში",
+        "საორთქლებელში",
+        "კაპილარულ მილში"
+      ],
+      "correctAnswer": "კონდენსატორში",
+      "sourceRef": {
+        "page": 46,
+        "questionNumber": 178
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-179",
+      "prompt": "ჩამოთვლილთაგან რომელ მოწყობილობაში გამოიყენება კაპილარული მილი?",
+      "options": [
+        "საყოფაცხოვრებო მაცივარში",
+        "ფანჯრის ჰაერის კონდიციონერში",
+        "წყლის გამაგრილებელში",
+        "ყველა ჩამოთვლილში"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილში",
+      "sourceRef": {
+        "page": 46,
+        "questionNumber": 179
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-180",
+      "prompt": "თუ საჭიროა, სამაცივრო სისტემაში სითხის რესივერი ჩართულია:",
+      "options": [
+        "კომპრესორის შემდეგ",
+        "თ.მ.ვ.-ს შემდეგ",
+        "კონდსატორის შემდეგ",
+        "საორთქლებლის შემდეგ"
+      ],
+      "correctAnswer": "კონდსატორის შემდეგ",
+      "sourceRef": {
+        "page": 46,
+        "questionNumber": 180
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-181",
+      "prompt": "ჩამოთვლილთაგან რომელი მაცივარაგენტი გამოიყენება თვითმფრინავის სამაცივრო მოწყობილობებში?",
+      "options": [
+        "R22",
+        "R410A",
+        "R744",
+        "R729"
+      ],
+      "correctAnswer": "R729",
+      "sourceRef": {
+        "page": 46,
+        "questionNumber": 181
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-182",
+      "prompt": "ჩამოთვლილთაგან ASHRAE-ს რომელი საერთაშორისო აღნიშვნა შეესაბამება ნახშირორჟანგს როგორც მაცივარაგენტს?",
+      "options": [
+        "R729",
+        "R744",
+        "R717",
+        "R718"
+      ],
+      "correctAnswer": "R744",
+      "sourceRef": {
+        "page": 47,
+        "questionNumber": 182
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-183",
+      "prompt": "ჩამოთვლილთაგან ASHRAE-ს რომელი საერთაშორისო აღნიშვნა შეესაბამება წყალს როგორც მაცივარაგენტს?",
+      "options": [
+        "R718",
+        "R744",
+        "R717",
+        "R729"
+      ],
+      "correctAnswer": "R718",
+      "sourceRef": {
+        "page": 47,
+        "questionNumber": 183
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-184",
+      "prompt": "ჩამოთვლილთაგან ASHRAE-ს რომელი საერთაშორისო აღნიშვნა შეესაბამება ამიაკს როგორც მაცივარაგენტს?",
+      "options": [
+        "R718",
+        "R744",
+        "R717",
+        "R729"
+      ],
+      "correctAnswer": "R717",
+      "sourceRef": {
+        "page": 47,
+        "questionNumber": 184
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-185",
+      "prompt": "ჩამოთვლილთაგან ASHRAE-ს რომელი საერთაშორისო აღნიშვნა შეესაბამება ჰაერს როგორც მაცივარაგენტს?",
+      "options": [
+        "R718",
+        "R744",
+        "R717",
+        "R729"
+      ],
+      "correctAnswer": "R729",
+      "sourceRef": {
+        "page": 47,
+        "questionNumber": 185
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-186",
+      "prompt": "თოვლის ქურქი საორთქლებელში:",
+      "options": [
+        "უმჯობესებს თბოცვლას",
+        "ზრდის ენერგიის მოხმარებას",
+        "ზრდის სამაცივრო კოეფიციენტს",
+        "ამცირებს ენერგიის მომარებას"
+      ],
+      "correctAnswer": "ზრდის ენერგიის მოხმარებას",
+      "sourceRef": {
+        "page": 48,
+        "questionNumber": 186
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-187",
+      "prompt": "თუ კონდენსაციის წნევა ძალიან გაიზარდა, მიზეზი შეიძლება იყოს:",
+      "options": [
+        "გამაცივებელი წყლის მიწოდების შეფერხება",
+        "კონდესატორის წიბოების გაჭუჭყიანება",
+        "სისტემაში არაკონდენსირებადი გაზის (ჰაერის ან აზოტის) არსებობა",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 48,
+        "questionNumber": 187
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-188",
+      "prompt": "თუ საჭიროა, სამაცივრო სისტემაში სითხის გამომყოფი ჩართულია:",
+      "options": [
+        "კომპრესორის წინ",
+        "თ.მ.ვ.-ს წინ",
+        "კონდენსატორის წინ",
+        "საორთქლებლის წინ"
+      ],
+      "correctAnswer": "კომპრესორის წინ",
+      "sourceRef": {
+        "page": 48,
+        "questionNumber": 188
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-189",
+      "prompt": "კომპრესორში ჰიდრავლიკური დარტყმის მიზეზი შეიძლება იყოს:",
+      "options": [
+        "თოვლის ქურქი საორთქლებელში",
+        "არასწორად შერჩეული თ.მ.ვ.",
+        "მაცივარაგენტის სიჭარბე სისტემაში",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 48,
+        "questionNumber": 189
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-190",
+      "prompt": "რა შემთხვევაში არ შეიძლება იყოს მაცივარაგენტის კონტეინერი მიერთებული სისტემის მაღალი წნევის მხარეს?",
+      "options": [
+        "როდესაც სისტემაში იტვირთება ერთკომპონენტიანი მაცივარაგენტი",
+        "როდესაც სისტემაში იტვირთება ზეოტროპული ნარევი",
+        "როდესაც წნევა სისტემაში კონტეინერში მოთავსებული მაცივარაგენტის წნევაზე მაღალია",
+        "როდესაც სისტემაში იტვირთება აზეოტროპული ნარევი"
+      ],
+      "correctAnswer": "როდესაც წნევა სისტემაში კონტეინერში მოთავსებული მაცივარაგენტის წნევაზე მაღალია",
+      "sourceRef": {
+        "page": 49,
+        "questionNumber": 190
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-191",
+      "prompt": "რა შემთხვევაში არის აუცილებელი, რომ მაცივარაგენტი ჩაიტვირთოს სისტემაში სითხის სახით?",
+      "options": [
+        "როდესაც სისტემაში იტვირთება ერთკომპონენტიანი მაცივარაგენტი",
+        "როდესაც სისტემაში იტვირთება ზეოტროპული ნარევი",
+        "როდესაც სისტემაში იტვირთება ბუნებრივი მაცივარაგენტი",
+        "როდესაც სისტემაში იტვირთება აზეოტროპული ნარევი"
+      ],
+      "correctAnswer": "როდესაც სისტემაში იტვირთება ზეოტროპული ნარევი",
+      "sourceRef": {
+        "page": 49,
+        "questionNumber": 191
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-192",
+      "prompt": "რა შემთხვევაში შეიძლება ჩაიტვირთოს თხევადი მაცივარაგენტი სამაცივრო სისტემაში მისივე კომპრესორის მეშვეობით?",
+      "options": [
+        "როდესაც სისტემა აღჭურვილია სითხის გამომყოფით",
+        "როდესაც სისტემაში იტვირთება ზეოტროპული ნარევი",
+        "როდესაც სისტემა შეიცავს ხაზურ რესივერს",
+        "როდესაც სისტემაში იტვირთება აზეოტროპული ნარევი"
+      ],
+      "correctAnswer": "როდესაც სისტემა აღჭურვილია სითხის გამომყოფით",
+      "sourceRef": {
+        "page": 49,
+        "questionNumber": 192
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-193",
+      "prompt": "რა შემთხვევაში შეიძლება ზეოტროპული ნარევის დამატება სამაცივრო სისტემაში?",
+      "options": [
+        "თუ გაჟონილი მაცივარაგენტის რაოდენობა არ აღემატება საერთო რაოდენობის 10%-ს",
+        "თუ გაჟონილი მაცივარაგენტის რაოდენობა არ აღემატება საერთო რაოდენობის 25%-ს",
+        "თუ გაჟონვა მოხდა სამაცივრო სისტემის დაბალი წნევის მხარეს",
+        "მხოლოდ მას შემდეგ, რაც იდენტიფიკატორით დადასტურდება, რომ გადახრა ნარევის კომპონენტების პროცენტულ შემადგენლობაში დასაშვებ ფარგლებშია"
+      ],
+      "correctAnswer": "მხოლოდ მას შემდეგ, რაც იდენტიფიკატორით დადასტურდება, რომ გადახრა ნარევის კომპონენტების პროცენტულ შემადგენლობაში დასაშვებ ფარგლებშია",
+      "sourceRef": {
+        "page": 49,
+        "questionNumber": 193
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-194",
+      "prompt": "რა განსხვავებაა მაცივარაგენტის სტაციონარულ დეტექტორსა და ჟონვის დეტექტორს შორის?",
+      "options": [
+        "სტაციონარული დეტექტორის მგრძნობიარობა მეტია",
+        "სტაციონარული დეტექტორი განასხვავებს მეტი სახის მაცივარაგენტს",
+        "სტაციონარული დეტექტორი ვერ ადგენს გაჟონვის ადგილს",
+        "არავითარი განსხვავება არ არის, გარდა იმისა, რომ ერთი სტაციონარულად მაგრდება და მეორე პორტაბელურია"
+      ],
+      "correctAnswer": "სტაციონარული დეტექტორი ვერ ადგენს გაჟონვის ადგილს",
+      "sourceRef": {
+        "page": 50,
+        "questionNumber": 194
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-195",
+      "prompt": "საორთქლებლის გასაციებელი წყლის ჩაყინვით გამოწვეული დაზიანების მთავარი მიზეზია:",
+      "options": [
+        "დუღილის ტემპერატურის შემცირება",
+        "სამაცივრო სისტემაზე თბური დატვირთვის შემცირება",
+        "ნაკადის რელეს დაზიანება",
+        "თ.მ.ვ.-ს დაზიანება"
+      ],
+      "correctAnswer": "ნაკადის რელეს დაზიანება",
+      "sourceRef": {
+        "page": 50,
+        "questionNumber": 195
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-196",
+      "prompt": "რა განსხვავებაა ჰაერის კონდიციონერის სამაცივრო კოეფიციენტსა და ენერგოეფექტურობის კოეფიციენტს შორის?",
+      "options": [
+        "ერთმანეთის შებრუნებული კოეფიციენტებია",
+        "პირველი წარმოადგენს მიღებული სიცივის შეფარდებას კომპრესორში შეკუმშვაზე დახარჯულ ენერგიასთან, მეორე - მიღებული სიცივის შეფარდებას ენერგოდანახარჯების სრულ რაოდენობასთან",
+        "პირველი არის გაგრილების ეფექტურობის მაჩვენებელი, მეორე - გათბობის ეფექტურობის",
+        "ჰაერის კონდიციონერის შემთხვევაში ეს კოეფიციენტები ტოლია"
+      ],
+      "correctAnswer": "პირველი წარმოადგენს მიღებული სიცივის შეფარდებას კომპრესორში შეკუმშვაზე დახარჯულ ენერგიასთან, მეორე - მიღებული სიცივის შეფარდებას ენერგოდანახარჯების სრულ რაოდენობასთან",
+      "sourceRef": {
+        "page": 50,
+        "questionNumber": 196
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-197",
+      "prompt": "რას უდრის მაცივარაგენტის ფარდობითი დანაკარგის დასაშვები ნორმა?",
+      "options": [
+        "ნორმალურად მომუშავე სამაცივრო სისტემიდან მაცივარაგენტის გაჟონვას ადგილი არა აქვს",
+        "10%",
+        "25%",
+        "40%"
+      ],
+      "correctAnswer": "ნორმალურად მომუშავე სამაცივრო სისტემიდან მაცივარაგენტის გაჟონვას ადგილი არა აქვს",
+      "sourceRef": {
+        "page": 50,
+        "questionNumber": 197
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-198",
+      "prompt": "როგორ მოქმედებს ადამიანზე სათავსოს ჰაერში ჟანგბადის შემცველობის 15%- მდე შემცირება?",
+      "options": [
+        "დაზარალებული კარგავს გონებას",
+        "დაზარალებულს ემართება კრუნჩხვა",
+        "იწვევს ფიზიკური და გონებრივი შესაძლებლობების დაქვეითებას, რომელიც შეუმჩნეველია დაზარალებულისათვის",
+        "არ მოქმედებს ჯანმრთელ ადამიანზე"
+      ],
+      "correctAnswer": "იწვევს ფიზიკური და გონებრივი შესაძლებლობების დაქვეითებას, რომელიც შეუმჩნეველია დაზარალებულისათვის",
+      "sourceRef": {
+        "page": 51,
+        "questionNumber": 198
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-199",
+      "prompt": "სათავსოში ჟანგბადის უკმარისობით დაზარალებულის პირველი დახმარება ითვალისწინებს:",
+      "options": [
+        "დაზარალებულის სასწრაფო გაყვანას სუფთა ჰაერზე",
+        "სათავსოში არსებული გაზით დაბინძურებული ტანსაცმლის გახდას",
+        "დაზარალებულის მოთავსებას მშვიდ და თბილ გარემოში",
+        "ყველა ჩამოთვლილს"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილს",
+      "sourceRef": {
+        "page": 51,
+        "questionNumber": 199
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-200",
+      "prompt": "როგორ მოქმედებს ადამიანზე სათავსოს ჰაერში 0.04%-0.07% ამიაკის არსებობა?",
+      "options": [
+        "იწვევს სასუნთქი გზების სპაზმს",
+        "იწვევს თვალის, ცხვირის, ყელის და სასუნთქი გზების დაუყოვნებლივ გაღიზიანებას",
+        "იგრძნობა დამახასიათებელი სუნი, რომელიც შეიძლება იყოს გამაღიზიანებელი",
+        "არ მოქმედებს ჯანმრთელ ადამიანზე"
+      ],
+      "correctAnswer": "იწვევს თვალის, ცხვირის, ყელის და სასუნთქი გზების დაუყოვნებლივ გაღიზიანებას",
+      "sourceRef": {
+        "page": 51,
+        "questionNumber": 200
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-201",
+      "prompt": "როგორ მოქმედებს ადამიანზე სათავსოს ჰაერში 2% ნახშირორჟანგის არსებობა?",
+      "options": [
+        "გრძნობის სწრაფი დაკარგვა და კრუნჩხვა",
+        "იწვევს სასუნთქი გზების სპაზმს",
+        "შეიძლება იმოქმედოს სუნთქვით ფუნქციაზე და გამოიწვიოს აღგზნება ცენტრალური ნერვული სისტემის შემდგომი დეპრესიით. იზრდება სუნთქვის სიხშირე",
+        "არ მოქმედებს ადამიანზე"
+      ],
+      "correctAnswer": "შეიძლება იმოქმედოს სუნთქვით ფუნქციაზე და გამოიწვიოს აღგზნება ცენტრალური ნერვული სისტემის შემდგომი დეპრესიით. იზრდება სუნთქვის სიხშირე",
+      "sourceRef": {
+        "page": 51,
+        "questionNumber": 201
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-202",
+      "prompt": "რატომ უნდა შეიცვალოს პოლიეთერული ზეთი კომპრესორში, თუ სამაცივრო სისტემა ხანგრძლივი დროის განმავლობაში იყო არაჰერმეტული?",
+      "options": [
+        "იმიტომ, რომ პოლიეთერული ზეთი არის ძალიან ჰიგროსკოპული და ჰაერიდან იღებს ტენს",
+        "იმიტომ, რომ მასში კომპრესორის მუშაობის დროს გროვდება ლითონის ნაფხვენები",
+        "რადგან პოლიეთერულ ზეთს შეიძლება გასული ჰქონდეს ვარგისიანობის ვადა",
+        "რადგან ასე წერია შესაბამის სტანდარტში"
+      ],
+      "correctAnswer": "იმიტომ, რომ პოლიეთერული ზეთი არის ძალიან ჰიგროსკოპული და ჰაერიდან იღებს ტენს",
+      "sourceRef": {
+        "page": 52,
+        "questionNumber": 202
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "a"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-203",
+      "prompt": "სისტემიდან მაცივარაგენტის გაჟონვის მიზეზი შეიძლება იყოს:",
+      "options": [
+        "ვიბრაცია",
+        "კოროზია",
+        "არასწორად შერჩეული მასალები",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 52,
+        "questionNumber": 203
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-204",
+      "prompt": "სამაცივრო სისტემის გამოყენების განმსაზღვრელი ძირითადი ფაქტორია:",
+      "options": [
+        "ტექნოლოგიურობა",
+        "უსაფრთხოება",
+        "ღირებულება",
+        "ყველა ჩამოთვლილი"
+      ],
+      "correctAnswer": "ყველა ჩამოთვლილი",
+      "sourceRef": {
+        "page": 52,
+        "questionNumber": 204
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "d"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-205",
+      "prompt": "რა დანიშნულება აქვს სამაცივრო სისტემაში სოლენოიდურ ვენტილს?",
+      "options": [
+        "ამცირებს მაცივარაგენტის წნევას",
+        "ელექტრულად კეტავს ან ხსნის სისტემის რომელიმე ნაწილს",
+        "მართავს კომპრესორის ჩართვა-გამორთვას",
+        "უზრუნველყოფს სისტემის ავარიულ გამორთვას"
+      ],
+      "correctAnswer": "ელექტრულად კეტავს ან ხსნის სისტემის რომელიმე ნაწილს",
+      "sourceRef": {
+        "page": 52,
+        "questionNumber": 205
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "b"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    },
+    {
+      "id": "q-206",
+      "prompt": "რა დანიშნულება აქვს სამაცივრო სისტემაში წნევის რელეს?",
+      "options": [
+        "ამცირებს მაცივარაგენტის წნევას",
+        "ელექტრულად კეტავს ან ხსნის სისტემის რომელიმე ნაწილს",
+        "იცავს სისტემას ავარულ რეჟიმში მუშაობისგან",
+        "უზრუნველყოფს სისტემის ეფექტურობას"
+      ],
+      "correctAnswer": "იცავს სისტემას ავარულ რეჟიმში მუშაობისგან",
+      "sourceRef": {
+        "page": 52,
+        "questionNumber": 206
+      },
+      "review": {
+        "needsManualReview": false,
+        "reasons": []
+      },
+      "detection": {
+        "method": "underline-geometry-with-bold-fallback-note",
+        "confidence": "high",
+        "underlineMatches": [
+          "c"
+        ],
+        "notes": [
+          "Correct answer detected from an underline path overlapping a single option line."
+        ]
+      }
+    }
+  ]
+}
