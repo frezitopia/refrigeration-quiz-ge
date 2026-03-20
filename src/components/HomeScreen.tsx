@@ -3,8 +3,6 @@ import { CATEGORY_RANGES } from '../lib/categories';
 
 interface HomeScreenProps {
   totalQuestions: number;
-  flaggedCount: number;
-  readyCount: number;
   onStart: (mode: QuizMode) => void;
   hasResume: boolean;
   onResume: () => void;
@@ -12,8 +10,6 @@ interface HomeScreenProps {
 
 export function HomeScreen({
   totalQuestions,
-  flaggedCount,
-  readyCount,
   onStart,
   hasResume,
   onResume,
@@ -25,10 +21,6 @@ export function HomeScreen({
         <h1 id="app-title">
           მაცივარაგენტზე მომუშავე <span>მოწყობილობების ტექნიკოსთა</span> საგამოცდო ტესტი
         </h1>
-        <p className="hero-copy">
-          კითხვები ავტომატურად არის ამოღებული PDF-დან. თითოეულ ახალ სესიაზე იცვლება კითხვების
-          და პასუხების რიგითობა, ხოლო მიმდინარე პროგრესი ინახება ბრაუზერში.
-        </p>
         <div className="stats-row" aria-label="ტესტის საერთო სტატისტიკა">
           <div className="stat-card">
             <strong>{totalQuestions}</strong>
@@ -57,41 +49,23 @@ export function HomeScreen({
       </div>
 
       <div className="mode-grid">
-        <button className="mode-card" type="button" onClick={() => onStart('learning')}>
+        <button className="mode-card mode-button" type="button" onClick={() => onStart('learning')}>
           <span className="mode-label">სასწავლო რეჟიმი</span>
-          <strong>გაიარეთ ყველა ხელმისაწვდომი კითხვა ნაბიჯ-ნაბიჯ</strong>
-          <p>თითოეული პასუხის შემდეგ მაშინვე ნახავთ სწორ პასუხს და მიმდინარე შედეგს.</p>
+          <strong>სრული კითხვარი</strong>
+          <p>ყველა კითხვა თანმიმდევრულად</p>
         </button>
 
-        <button className="mode-card" type="button" onClick={() => onStart('exam')}>
+        <button className="mode-card mode-button" type="button" onClick={() => onStart('exam')}>
           <span className="mode-label">საგამოცდო რეჟიმი</span>
-          <strong>30 შემთხვევითი კითხვა და მაქსიმუმ 3 შეცდომა</strong>
-          <p>მესამე არასწორი პასუხისთანავე მცდელობა სრულდება და თავიდან უნდა დაიწყოთ.</p>
+          <strong>30 შემთხვევითი კითხვა</strong>
+          <p>მაქსიმუმ 3 შეცდომა</p>
         </button>
-      </div>
-
-      <div className="info-strip">
-        <div className="info-chip">
-          <strong>{readyCount}</strong>
-          <span>მზად არის ქვიზისთვის</span>
-        </div>
-        <div className="info-chip">
-          <strong>{flaggedCount}</strong>
-          <span>საჭიროებს გადამოწმებას</span>
-        </div>
       </div>
 
       {hasResume ? (
         <button className="secondary-action" type="button" onClick={onResume}>
           გაგრძელება შენახული სესიიდან
         </button>
-      ) : null}
-
-      {flaggedCount > 0 ? (
-        <p className="home-note">
-          გადაუმოწმებელი კითხვები დროებით გამორიცხულია აქტიური სესიებიდან, სანამ
-          [data/questions.json](/Users/anriakhaladze/Documents/New%20project/data/questions.json)-ში არ გადაიხედება.
-        </p>
       ) : null}
     </section>
   );

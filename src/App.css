@@ -114,7 +114,6 @@
 .answers-grid,
 .result-actions,
 .category-list,
-.info-strip,
 .mistake-answers {
   display: grid;
   gap: 0.68rem;
@@ -129,7 +128,6 @@
 .mode-card,
 .question-index-tag,
 .category-tag,
-.info-chip,
 .mistake-item {
   background: var(--bg-card);
   border: 1px solid var(--border);
@@ -200,12 +198,19 @@
 
 .mode-card {
   display: grid;
-  gap: 0.7rem;
-  min-height: 8rem;
-  padding: 0.95rem;
+  gap: 0.45rem;
+  min-height: 7.2rem;
+  padding: 0.9rem 0.95rem;
   text-align: left;
   border-radius: 0;
   cursor: pointer;
+}
+
+.mode-button {
+  align-content: center;
+  justify-items: start;
+  border-color: rgba(17, 215, 255, 0.34);
+  box-shadow: inset 0 0 0 1px rgba(17, 215, 255, 0.08);
 }
 
 .mode-card:hover,
@@ -233,8 +238,12 @@
 
 .mode-card strong {
   color: var(--text);
-  font-size: 1rem;
+  font-size: 1.06rem;
   line-height: 1.22;
+}
+
+.mode-button p {
+  font-size: 0.78rem;
 }
 
 .secondary-action,
@@ -269,23 +278,6 @@
   background: rgba(17, 30, 52, 0.72);
   color: var(--text);
   border-color: var(--border);
-}
-
-.info-strip {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.info-chip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.62rem 0.76rem;
-}
-
-.info-chip strong {
-  color: var(--accent);
-  font-size: 1rem;
 }
 
 .quiz-card,

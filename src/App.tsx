@@ -11,15 +11,13 @@ import {
   submitAnswer,
   type QuizSession,
 } from './lib/quiz-session';
-import { getFlaggedQuestions, getQuestionBank, getReadyQuestions } from './lib/question-bank';
+import { getQuestionBank } from './lib/question-bank';
 import { loadStoredSession, saveStoredSession } from './lib/storage';
 import type { QuizMode } from './lib/types';
 
 function App() {
   const [session, setSession] = useState<QuizSession | null>(() => loadStoredSession());
   const questionBank = useMemo(() => getQuestionBank(), []);
-  const readyQuestions = useMemo(() => getReadyQuestions(), []);
-  const flaggedQuestions = useMemo(() => getFlaggedQuestions(), []);
 
   useEffect(() => {
     saveStoredSession(session);
@@ -61,8 +59,6 @@ function App() {
       <main className="app-shell">
         <HomeScreen
           totalQuestions={questionBank.totalQuestions}
-          flaggedCount={flaggedQuestions.length}
-          readyCount={readyQuestions.length}
           onStart={handleStart}
           hasResume={Boolean(loadStoredSession())}
           onResume={handleResume}
